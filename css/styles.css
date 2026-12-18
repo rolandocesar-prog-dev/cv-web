@@ -796,6 +796,48 @@ strong {
     color: var(--text-soft);
 }
 
+/* Dos teléfonos con capturas del sistema; el segundo, un poco más abajo. */
+.featured__media.phones {
+    flex-direction: column;
+    gap: 18px;
+}
+
+.phones__row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: clamp(12px, 2vw, 20px);
+    width: 100%;
+}
+
+.phone {
+    flex: 0 1 210px;
+    min-width: 0;
+    padding: 6px;
+    border: 1px solid var(--line-strong);
+    border-radius: 28px;
+    background: #050506;
+}
+
+.phone:nth-child(2) {
+    margin-top: 48px;
+}
+
+.featured__media .phone img {
+    display: block;
+    height: auto;
+    border: 0;
+    border-radius: 22px;
+}
+
+.phones figcaption {
+    max-width: 46ch;
+    font-size: 13px;
+    color: var(--text-faint);
+    text-align: center;
+    text-wrap: pretty;
+}
+
 .case-log {
     margin-top: 56px;
 }
