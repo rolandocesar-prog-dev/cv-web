@@ -50,14 +50,14 @@ PROFILE_LINKS = [
 ]
 
 PROFILE = (
-    "Desarrollador full stack y móvil con más de cinco años como profesional independiente. "
-    "Construyo apps con Flutter, interfaces web con React y backends con TypeScript (NestJS) y "
-    "Python, con pruebas "
+    "Desarrollador full stack y móvil con más de cinco años como freelance. "
+    "Opero en producción la plataforma con la que un fotógrafo de eventos vende sus fotos: más "
+    "de 900 vendidas desde octubre de 2026. Construyo apps con Flutter, interfaces web con React "
+    "y Next.js y backends con TypeScript (NestJS) y Python, con pruebas "
     "automatizadas y CI. Publiqué 4 apps en Google Play y App Store para empresas de delivery y "
     "movilidad, con experiencia en QA. Aplico IA a problemas concretos: RAG con evaluación "
     "medible, agentes con MCP y aprobación humana, y lectura de documentos con modelos de visión. "
-    "Siete proyectos propios con código abierto, más de 1.000 pruebas automatizadas y demos en "
-    "línea."
+    "Siete proyectos de código abierto, más de 1.000 pruebas automatizadas y demos en línea."
 )
 
 APPS_INTRO = (
@@ -67,14 +67,14 @@ APPS_INTRO = (
 )
 APPS = [
     (
-        "App de delivery y servicios — módulo cliente",
+        "GoPlus — módulo cliente (delivery y servicios)",
         [
             ("Google Play", "https://play.google.com/store/apps/details?id=com.goplus.customerapp"),
             ("App Store", "https://apps.apple.com/bo/app/id6787314464"),
         ],
     ),
     (
-        "App de delivery y servicios — módulo repartidor",
+        "GoPlus Driver — módulo repartidor",
         [
             ("Google Play", "https://play.google.com/store/apps/details?id=com.goplus.driverapp"),
             ("App Store", "https://apps.apple.com/bo/app/id6787321937"),
@@ -90,37 +90,58 @@ APPS = [
     ),
 ]
 
-EXPERIENCE = [
+# (título, periodo y modalidad, logros, enlaces), de lo más reciente a lo más antiguo
+EXPERIENCE: list[tuple[str, str, list[str], list[tuple[str, str]]]] = [
     (
-        "Desarrollador móvil y web — Startup tecnológica (Santa Cruz de la Sierra)",
-        "Freelance remoto · Proyecto completado",
+        "Desarrollador full stack — Erico Fotografías (Tarija)",
+        "Freelance · ago. 2026 – actualidad · sistema en producción con clientes reales",
+        [
+            "Plataforma web de venta de fotos de eventos: el cliente elige sus fotos con marca de "
+            "agua, paga con QR y recibe por WhatsApp un enlace de descarga. Next.js, TypeScript, "
+            "Supabase (RLS) y Cloudflare R2 y Containers.",
+            "Más de 900 fotos vendidas en más de 200 pedidos pagados desde octubre de 2026. En "
+            "línea a las 3 semanas de empezar el desarrollo; operación de USD 6–12 al mes.",
+            "Único desarrollador: requisitos, desarrollo, despliegue y operación. Cuando el "
+            "hosting suspendió el sitio, lo migré a Cloudflare en dos días; revisión de seguridad "
+            "con 21 hallazgos y CI de ~24 a ~11 minutos por cambio.",
+        ],
+        [("Sitio", "https://ericofotografias.com")],
+    ),
+    (
+        "Desarrollador móvil y web — GoPlus (Santa Cruz de la Sierra)",
+        "Freelance remoto · may. 2025 – ago. 2026",
         [
             "Desarrollo de aplicaciones móviles multiplataforma con Flutter para Android e iOS, y "
             "panel web administrativo en React.",
-            "Arquitectura de backend en tiempo real sobre Firebase (autenticación, base de datos, "
-            "notificaciones push y almacenamiento).",
+            "Backend en tiempo real con Firebase: autenticación, base de datos, notificaciones "
+            "push y almacenamiento.",
             "Publicación y versionado de las aplicaciones en Google Play y App Store.",
         ],
+        [],
     ),
     (
         "Desarrollador de aplicaciones móviles — Llévame",
-        "Startup de movilidad · Freelance",
+        "Startup de movilidad · Freelance · may. 2022 – nov. 2023",
         [
             "Desarrollo de las aplicaciones móviles de la plataforma (módulos pasajero y "
             "conductor) y publicación en App Store.",
-            "Aseguramiento de calidad (QA): pruebas de funcionalidad, usabilidad, rendimiento y "
-            "seguridad sobre aplicación React Native.",
+            "QA de la app en React Native: pruebas de funcionalidad, usabilidad, rendimiento y "
+            "seguridad.",
         ],
+        [],
     ),
     (
         "Desarrollador full stack — Proyectos independientes",
-        "Tarija, Bolivia · 2020 – actualidad",
+        "Tarija, Bolivia · Freelance · 2020 – actualidad",
         [
-            "Desarrollo de sistemas web a medida y sitios institucionales para empresas y "
-            "organizaciones locales.",
-            "Integración de servicios y APIs REST, modelado de bases de datos relacionales y "
-            "despliegue en producción.",
+            "Sitio web institucional sin frameworks, con foco en rendimiento y accesibilidad "
+            "(HTML, CSS y JavaScript; 2025).",
+            "Cuestionario ciudadano interactivo con resultados en tiempo real (Angular y "
+            "TypeScript; 2024 – 2025).",
+            "Sistema de despacho de llamadas para Radio Móvil Andaluz: registro de clientes, "
+            "historial y panel de operadores en tiempo real (PHP, JavaScript y MySQL; 2021).",
         ],
+        [],
     ),
 ]
 
@@ -195,32 +216,11 @@ PROJECTS: list[tuple[str, str, str, list[tuple[str, str]]]] = [
         ],
     ),
     (
-        "App OTN-PB — Monitoreo de estaciones meteorológicas",
+        "App OTN-PB: monitoreo de estaciones meteorológicas — Proyecto académico (2021)",
         "Flutter · Spring Boot · PostgreSQL",
         "Aplicación móvil para visualización y monitoreo en tiempo real de estaciones "
         "meteorológicas satelitales en el valle central de Tarija, orientada a apoyar la actividad "
         "agrícola de la región.",
-        [],
-    ),
-    (
-        "Sistema de Radio Móvil Andaluz",
-        "PHP · JavaScript · Ajax · MySQL",
-        "Sistema completo para control y despacho de llamadas radiales: registro de clientes, "
-        "historial de servicios y panel de operadores en tiempo real.",
-        [],
-    ),
-    (
-        "Cuestionario ciudadano interactivo",
-        "Angular · TypeScript",
-        "Plataforma web interactiva de cuestionario ciudadano con procesamiento y visualización de "
-        "resultados en tiempo real.",
-        [],
-    ),
-    (
-        "Sitio web institucional",
-        "HTML5 · CSS3 · JavaScript",
-        "Sitio institucional desarrollado sin frameworks, con foco en rendimiento, accesibilidad y "
-        "tiempos de carga reducidos.",
         [],
     ),
 ]
@@ -228,12 +228,12 @@ PROJECTS: list[tuple[str, str, str, list[tuple[str, str]]]] = [
 SKILLS = [
     (
         "Núcleo",
-        "Flutter, Dart, TypeScript, JavaScript, React, NestJS, Python (FastAPI), PostgreSQL, "
-        "Firebase, Docker, Git y GitHub",
+        "Flutter, Dart, TypeScript, JavaScript, React, Next.js, NestJS, Python (FastAPI), "
+        "PostgreSQL, Supabase, Firebase, Cloudflare, Docker, Git y GitHub",
     ),
     (
         "Complementario",
-        "React Native, Angular, Spring Boot, Java, PHP, MySQL, Supabase",
+        "React Native, Angular, Spring Boot, Java, PHP, MySQL",
     ),
     (
         "IA y calidad",
@@ -399,7 +399,7 @@ def apps(c: SimpleNamespace) -> list[Flowable]:
 
 def experience(c: SimpleNamespace) -> list[Flowable]:
     blocks: list[Block] = []
-    for title, meta, bullets in c.EXPERIENCE:
+    for title, meta, bullets, links in c.EXPERIENCE:
         items = ListFlowable(
             [ListItem(Paragraph(text(b), STYLES["body"]), leftIndent=10) for b in bullets],
             bulletType="bullet",
@@ -413,6 +413,7 @@ def experience(c: SimpleNamespace) -> list[Flowable]:
                 Paragraph(text(title), STYLES["item"]),
                 Paragraph(text(meta), STYLES["meta"]),
                 items,
+                *(link_line(label, url) for label, url in links),
             ]
         )
     return section(c.HEADINGS.experience, *blocks)
@@ -477,8 +478,8 @@ def build(c: SimpleNamespace, output: Path) -> None:
     story: list[Flowable] = [
         *header(c),
         *section(c.HEADINGS.profile, [Paragraph(text(c.PROFILE), STYLES["body"])]),
-        *apps(c),
         *experience(c),
+        *apps(c),
         *projects(c),
         *skills(c),
         *labeled_lines(c.HEADINGS.education, c.EDUCATION, " — "),

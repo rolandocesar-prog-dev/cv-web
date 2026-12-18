@@ -18,7 +18,9 @@ EN = SimpleNamespace(
     ],
     PROFILE=(
         "Full stack and mobile developer with more than five years as a freelance professional. "
-        "I build apps with Flutter, web interfaces with React and backends with TypeScript "
+        "I run the production platform an event photographer uses to sell photos: more than 900 "
+        "sold since October 2026. I build apps with Flutter, web interfaces with React and "
+        "Next.js and backends with TypeScript "
         "(NestJS) and Python, with automated tests and CI. I published 4 apps on Google Play and "
         "the App Store for delivery and ride-hailing companies, and I have QA experience. I apply "
         "AI to concrete problems: RAG with measurable evaluation, agents with MCP and human "
@@ -32,7 +34,7 @@ EN = SimpleNamespace(
     ),
     APPS=[
         (
-            "Delivery and services app — customer module",
+            "GoPlus — customer module (delivery and services)",
             [
                 (
                     "Google Play",
@@ -42,7 +44,7 @@ EN = SimpleNamespace(
             ],
         ),
         (
-            "Delivery and services app — courier module",
+            "GoPlus Driver — courier module",
             [
                 (
                     "Google Play",
@@ -62,35 +64,55 @@ EN = SimpleNamespace(
     ],
     EXPERIENCE=[
         (
-            "Mobile and web developer — Tech startup (Santa Cruz de la Sierra)",
-            "Remote freelance · Project completed",
+            "Full stack developer — Erico Fotografías (Tarija)",
+            "Freelance · Aug 2026 – present · system in production with real customers",
+            [
+                "Web platform for selling event photos: customers pick their watermarked photos, "
+                "pay with a QR code and get a WhatsApp link to download them. Next.js, "
+                "TypeScript, Supabase (RLS) and Cloudflare R2 and Containers.",
+                "More than 900 photos sold in more than 200 paid orders since October 2026. Live "
+                "3 weeks after development started; running costs of USD 6–12 a month.",
+                "Sole developer: requirements, development, deployment and operations. When the "
+                "hosting provider suspended the site, I moved it to Cloudflare in two days; "
+                "security review with 21 findings, and CI cut from ~24 to ~11 minutes per change.",
+            ],
+            [("Website", "https://ericofotografias.com")],
+        ),
+        (
+            "Mobile and web developer — GoPlus (Santa Cruz de la Sierra)",
+            "Remote freelance · May 2025 – Aug 2026",
             [
                 "Built cross-platform mobile apps with Flutter for Android and iOS, and a web "
                 "admin dashboard in React.",
-                "Designed a real-time backend on Firebase (authentication, database, push "
-                "notifications and storage).",
+                "Real-time backend on Firebase: authentication, database, push notifications "
+                "and storage.",
                 "Released and versioned the apps on Google Play and the App Store.",
             ],
+            [],
         ),
         (
             "Mobile app developer — Llévame",
-            "Ride-hailing startup · Freelance",
+            "Ride-hailing startup · Freelance · May 2022 – Nov 2023",
             [
                 "Built the platform's mobile apps (passenger and driver modules) and released "
                 "them on the App Store.",
-                "Quality assurance (QA): functional, usability, performance and security testing "
-                "of a React Native application.",
+                "QA of the React Native app: functional, usability, performance and security "
+                "testing.",
             ],
+            [],
         ),
         (
             "Full stack developer — Independent projects",
-            "Tarija, Bolivia · 2020 – present",
+            "Tarija, Bolivia · Freelance · 2020 – present",
             [
-                "Built custom web systems and institutional websites for local companies and "
-                "organizations.",
-                "Integrated services and REST APIs, modeled relational databases and deployed to "
-                "production.",
+                "Institutional website without frameworks, focused on performance and "
+                "accessibility (HTML, CSS and JavaScript; 2025).",
+                "Interactive citizen questionnaire with real-time results (Angular and "
+                "TypeScript; 2024 – 2025).",
+                "Call dispatch system for Radio Móvil Andaluz: customer records, history and a "
+                "real-time operator dashboard (PHP, JavaScript and MySQL; 2021).",
             ],
+            [],
         ),
     ],
     PROJECTS=[
@@ -165,40 +187,20 @@ EN = SimpleNamespace(
             ],
         ),
         (
-            "OTN-PB app — Weather station monitoring",
+            "OTN-PB app: weather station monitoring — Academic project (2021)",
             "Flutter · Spring Boot · PostgreSQL",
             "Mobile app to view and monitor satellite weather stations in real time in the "
             "central valley of Tarija, to support the region's farming.",
-            [],
-        ),
-        (
-            "Radio Móvil Andaluz dispatch system",
-            "PHP · JavaScript · Ajax · MySQL",
-            "Complete system for call control and dispatch: customer records, service history "
-            "and a real-time operator dashboard.",
-            [],
-        ),
-        (
-            "Interactive citizen questionnaire",
-            "Angular · TypeScript",
-            "Interactive web questionnaire that processes and displays results in real time.",
-            [],
-        ),
-        (
-            "Institutional website",
-            "HTML5 · CSS3 · JavaScript",
-            "Institutional site built without frameworks, focused on performance, accessibility "
-            "and short loading times.",
             [],
         ),
     ],
     SKILLS=[
         (
             "Core",
-            "Flutter, Dart, TypeScript, JavaScript, React, NestJS, Python (FastAPI), PostgreSQL, "
-            "Firebase, Docker, Git and GitHub",
+            "Flutter, Dart, TypeScript, JavaScript, React, Next.js, NestJS, Python (FastAPI), "
+            "PostgreSQL, Supabase, Firebase, Cloudflare, Docker, Git and GitHub",
         ),
-        ("Also used", "React Native, Angular, Spring Boot, Java, PHP, MySQL, Supabase"),
+        ("Also used", "React Native, Angular, Spring Boot, Java, PHP, MySQL"),
         (
             "AI and quality",
             "RAG and hybrid search, agents with MCP, E2E tests with Playwright, CI/CD with "

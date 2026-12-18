@@ -37,7 +37,7 @@ las pantallas (RF-13.7).
       stack y metadatos, en español e inglés (RF-13.1 a RF-13.5, RF-14, RF-15, RF-17, RF-19).
 - [x] 9. Pantallas con datos de demostración en el caso (RF-13.4).
 - [x] 10. Experiencia con fechas en la trayectoria, en español e inglés (RF-16).
-- [ ] 11. Los dos PDF con la experiencia primero y el caso de Erico (RF-18).
+- [x] 11. Los dos PDF con la experiencia primero y el caso de Erico (RF-18).
 - [ ] 12. Verificación en escritorio y celular, en español e inglés (cabecera de 940 a 1000 px,
       axe, PDF) y README.
 - [ ] 13. Testimonio de Erico (RF-13.6), cuando lo entregue.
