@@ -27,8 +27,24 @@ Cada tarea es un commit (Conventional Commits en español). Se marca `[x]` al te
 - [x] 5. Verificación en escritorio y celular, en español e inglés (capturas, axe, enlaces a los
       PDF) y README actualizado (tipografías, dirección visual, estructura).
 
+## Hito C — Caso en producción (2026-12)
+
+Rama `feat/caso-erico`. No se fusiona a `main` hasta que Erico autorice su nombre, el enlace y
+las pantallas (RF-13.7).
+
+- [x] 7. Specs del caso en producción y de la experiencia con fechas (RF-13 a RF-19).
+- [ ] 8. Sección «en producción» con el caso de Erico, portada, panel, cifras, orden y rótulos,
+      stack y metadatos, en español e inglés (RF-13.1 a RF-13.5, RF-14, RF-15, RF-17, RF-19).
+- [ ] 9. Pantallas con datos de demostración en el caso (RF-13.4).
+- [ ] 10. Experiencia con fechas en la trayectoria, en español e inglés (RF-16).
+- [ ] 11. Los dos PDF con la experiencia primero y el caso de Erico (RF-18).
+- [ ] 12. Verificación en escritorio y celular, en español e inglés (cabecera de 860 a 1000 px,
+      axe, PDF) y README.
+- [ ] 13. Testimonio de Erico (RF-13.6), cuando lo entregue.
+- [ ] 14. Publicar: fusionar a `main` con el permiso de Erico (RF-13.7).
+
 ## Fuera de este cambio
 
 - Regenerar `img/icons.svg` sin los símbolos que ya no se usan (`build-sprite.ps1`, en Windows).
-- Foto profesional nueva y fechas de cada experiencia (pendientes de Rolando).
+- Foto profesional nueva (pendiente de Rolando).
 - Registrar el sitio en Bing Webmaster Tools (con la cuenta de Rolando; se puede importar desde Search Console).

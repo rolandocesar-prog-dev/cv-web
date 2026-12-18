@@ -100,3 +100,38 @@ sin tilde (`de`, `con`, `para`, `pruebas`, `proyectos`…) fuera de los nombres 
    horizontal, sin textos cortados.
 3. axe (WCAG A/AA) sin violaciones críticas ni graves.
 4. Enlaces a los dos PDF presentes y con `download`.
+
+## 9. Caso en producción (cambio 2026-12)
+
+| Tema           | Decisión                                                                                                                                                                      | Motivo                                                                              |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| Ubicación      | Sección nueva `#production` antes de `#ecosystem`; los `id` existentes no cambian                                                                                             | Es la evidencia más fuerte, y los enlaces ya compartidos siguen funcionando.        |
+| Cifras de uso  | Redondeadas hacia abajo, con su periodo: 900+, 200+ y 30+                                                                                                                     | Puede haber pedidos de prueba; además siguen siendo ciertas cuando crecen.          |
+| Pantallas      | Capturas del sistema en local con los datos de ejemplo del seed, en WebP con tamaño reservado. Respaldo: las pantallas del diseño B, con la leyenda «Diseño de las pantallas» | Las galerías reales tienen fotos de menores; los datos del seed no tienen personas. |
+| Código         | Privado del cliente: «lo recorro contigo en una entrevista»                                                                                                                   | Convierte la falta de código en una invitación.                                     |
+| Datos del caso | `dl.case-facts` en cuadrícula con líneas de 1 px (`gap: 1px` sobre `--line`)                                                                                                  | El mismo recurso que el resto del sitio; se apila solo en celular.                  |
+| Bitácora       | Reutiliza `.rows` (fecha + título + texto)                                                                                                                                    | El patrón ya existe en la trayectoria.                                              |
+| Panel          | Dos `table` dentro de `.repo-status`: producción y código abierto                                                                                                             | Cada tabla tiene sus propios encabezados; más simple que grupos de filas.           |
+| Testimonio     | `figure.quote` solo cuando exista el texto de Erico                                                                                                                           | Nada de relleno en la página.                                                       |
+| PDF            | Experiencia antes de las apps; los 4 trabajos chicos pasan a la experiencia independiente                                                                                     | Mantener las 2 páginas con el caso nuevo.                                           |
+
+Estructura nueva de `main#main`:
+
+```
+section#hero        disponibilidad (con freelance) · h1 · propuesta · resumen · acciones
+                    + aside.repo-status (tabla «en producción» + tabla «código abierto»)
+section.figures     ul de 5 cifras (900+ fotos vendidas con el acento)
+section#production  01 / en producción — article.featured (caso + pantallas) + bitácora
+section#ecosystem   02 / ecosistema
+section#projects    03 / proyectos
+section#apps        04 / en tiendas
+section#skills      05 / stack (Next.js, Supabase y Cloudflare al núcleo)
+section#education   06 / trayectoria — experiencia con fechas + formación
+section#contact     07 / contacto
+```
+
+CSS: un bloque «En producción» entre «Secciones» y «Ecosistema» (`.case-facts`, `.phones`,
+`.phone`, `.case-log`), y en el bloque de la portada, la línea entre las dos tablas del panel.
+
+Verificación: la de §8, más la cabecera entre 860 y 1000 px (la navegación con un enlace más no
+debe partirse ni empujar el botón de idioma).

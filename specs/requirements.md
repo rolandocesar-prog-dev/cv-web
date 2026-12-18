@@ -113,3 +113,92 @@ español o en inglés.
 - RNF-04 Calidad: `npm run check:en`, `npm run lint` y `npm run format:check` en verde (son los
   pasos del CI).
 - RNF-05 Sin código muerto: se borran los módulos y estilos que el nuevo diseño ya no usa.
+
+---
+
+## Cambio 2026-12 — Caso en producción y experiencia con fechas
+
+### Contexto
+
+El CV abría con proyectos de demostración, y con la IA hoy cualquiera arma muchos proyectos: lo que
+distingue es un sistema con usuarios reales. La galería de Erico Fotografías
+(`ericofotografias.com`) está en producción desde el 2026-10-11: sus clientes eligen, pagan y
+reciben sus fotos. Rolando es su único desarrollador desde agosto de 2026. El código es privado del
+cliente y las galerías tienen fotos de menores (colegios y kínder).
+
+Las cifras de uso salen de una consulta de solo lectura a la base de producción del 2026-12-17:
+227 pedidos pagados, 920 fotos vendidas y 35 galerías con ventas. Como puede haber pedidos de
+prueba, se publican redondeadas hacia abajo: **200+ pedidos pagados, 900+ fotos vendidas y 30+
+eventos con ventas**. Los demás datos del caso se verificaron en el repositorio del cliente: en
+línea el 2026-10-11 (constitución del 2026-09-18), 101 PR fusionados, 16 ADR, USD 6–12 al mes, una
+galería de 741 fotos y la CI de ~24 a ~11 minutos por cambio.
+
+Este cambio modifica RF-03, RF-04, RF-05, RF-07 y RF-09, y amplía el alcance a los PDF.
+
+### Requisitos funcionales
+
+#### RF-13 Caso en producción
+
+- RF-13.1 Antes del ecosistema de inventario, la página DEBE tener la sección «01 / en producción»
+  (`#production`) con el caso de Erico Fotografías: qué hace el sistema, el rol de Rolando (único
+  desarrollador: requisitos, desarrollo, despliegue, operación y mantenimiento), el periodo
+  (ago. 2026 — hoy), el stack y un enlace al sitio.
+- RF-13.2 La sección DEBE mostrar las cifras de uso redondeadas hacia abajo, con su periodo, y los
+  datos de operación: en línea desde, eventos con ventas, costo mensual y cambios publicados.
+- RF-13.3 La sección DEBE incluir la bitácora «Lo que pasó en producción»: cada entrada con su
+  fecha, lo que pasó y lo que se hizo, comprobable en el repositorio del cliente.
+- RF-13.4 Las imágenes DEBEN ser pantallas con datos de demostración. La página NO DEBE mostrar
+  ninguna foto real de las galerías.
+- RF-13.5 La sección DEBE aclarar que el código es privado del cliente y ofrecer recorrerlo en una
+  entrevista.
+- RF-13.6 CUANDO Erico entregue su testimonio, la sección DEBE mostrarlo con su nombre. Mientras
+  tanto, la página NO DEBE tener marcadores ni textos de relleno.
+- RF-13.7 Este cambio NO DEBE fusionarse a `main` ni publicarse hasta que Erico autorice su nombre,
+  el enlace y las pantallas.
+
+#### RF-14 Portada y cifras (modifica RF-03 y RF-04)
+
+- RF-14.1 La disponibilidad DEBE incluir los proyectos freelance.
+- RF-14.2 La propuesta de valor y el resumen DEBEN mencionar el sistema en producción con clientes
+  reales, y la acción principal DEBE llevar a `#production`.
+- RF-14.3 El panel de la portada DEBE mostrar primero el sistema en producción (dominio, desde
+  cuándo y estado) y después los 7 repos con sus pruebas y su CI, en dos tablas accesibles.
+- RF-14.4 La fila de cifras DEBE mostrar cinco: 5+ años, 900+ fotos vendidas (con el acento), 4 apps
+  publicadas en tiendas, 7 proyectos abiertos con CI y 1.000+ pruebas.
+
+#### RF-15 Orden y rótulos (modifica RF-05 y RF-07)
+
+- RF-15.1 Las secciones DEBEN numerarse en el orden nuevo, en la página y en el menú: 01 en
+  producción, 02 ecosistema, 03 proyectos, 04 en tiendas, 05 stack, 06 trayectoria, 07 contacto.
+- RF-15.2 La sección de apps NO DEBE rotularse «en producción»: el lanzamiento comercial lo gestionó
+  cada empresa.
+- RF-15.3 La navegación y el menú DEBEN incluir «En producción».
+
+#### RF-16 Experiencia con fechas (modifica RF-09)
+
+- RF-16.1 La trayectoria DEBE mostrar primero la experiencia y después la formación. Cada
+  experiencia DEBE tener su periodo, su rol y el cliente o la empresa, de la más reciente a la más
+  antigua.
+- RF-16.2 Las fechas DEBEN ser las que confirme Rolando. Si un dato no se conoce, se muestra lo
+  confirmado (por ejemplo, solo el año), nunca uno inventado.
+
+#### RF-17 Stack
+
+- RF-17.1 El núcleo DEBE incluir Next.js, Supabase y Cloudflare, que se usan en producción.
+
+#### RF-18 PDF
+
+- RF-18.1 Los dos PDF DEBEN poner la experiencia antes de las apps, con el caso de Erico primero y
+  las mismas cifras redondeadas, y seguir en 2 páginas.
+
+#### RF-19 Inglés y buscadores
+
+- RF-19.1 Todo texto nuevo DEBE tener su entrada en `tools/en.json`, y `en/index.html` DEBE
+  regenerarse.
+- RF-19.2 La descripción, Open Graph y el JSON-LD DEBEN reflejar el sistema en producción y el stack
+  nuevo, y el sitemap DEBE actualizar `lastmod`.
+
+### Fuera de este cambio
+
+- La página del caso completo y el GIF del recorrido (siguiente iteración).
+- La imagen de previsualización con el panel nuevo.
