@@ -34,7 +34,7 @@ Escala: contenedor de 1200 px con margen lateral `clamp(16px, 4vw, 48px)`; secci
 ## 3. Estructura de la página
 
 ```
-header.header            nombre · nav (≥ 860 px) · English · botón Menú (< 860 px)
+header.header            nombre · nav (≥ 940 px) · English · botón Menú (< 940 px)
 nav#site-menu.menu       menú a pantalla completa (sin cambios de comportamiento)
 main#main
   section#hero           disponibilidad · h1 · rol y propuesta · resumen · acciones
@@ -61,8 +61,9 @@ Un solo `css/styles.css`, por bloques en este orden: tokens, base y reset, utili
 repos, cifras, ecosistema, proyectos, apps, stack, trayectoria, contacto, pie, volver arriba y
 movimiento reducido. Nomenclatura `bloque__elemento--modificador`, como hasta ahora.
 
-Diseño adaptable sin consultas de medios salvo en la cabecera (860 px) y en el diagrama del
-ecosistema (760 px: en celular se apila en una columna con conectores verticales): flex con `flex-wrap` y
+Diseño adaptable sin consultas de medios salvo en la cabecera (940 px), en el diagrama del
+ecosistema (760 px: en celular se apila en una columna con conectores verticales) y en los datos
+del caso en producción (480 px: de una a dos columnas fijas, para que no quede una celda vacía): flex con `flex-wrap` y
 cuadrículas `repeat(auto-fit, minmax(min(Npx, 100%), 1fr))`. Las líneas entre celdas se dibujan con
 `gap: 1px` sobre el color de borde, para que no queden bordes sueltos al apilarse.
 
@@ -133,5 +134,5 @@ section#contact     07 / contacto
 CSS: un bloque «En producción» entre «Secciones» y «Ecosistema» (`.case-facts`, `.phones`,
 `.phone`, `.case-log`), y en el bloque de la portada, la línea entre las dos tablas del panel.
 
-Verificación: la de §8, más la cabecera entre 860 y 1000 px (la navegación con un enlace más no
+Verificación: la de §8, más la cabecera entre 940 y 1000 px (la navegación con un enlace más no
 debe partirse ni empujar el botón de idioma).

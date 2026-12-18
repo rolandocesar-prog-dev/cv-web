@@ -31,7 +31,7 @@ español o en inglés.
 ### RF-02 Cabecera y navegación
 
 - RF-02.1 La cabecera DEBE mostrar el nombre, los enlaces a las secciones y el cambio de idioma.
-- RF-02.2 CUANDO el ancho de la ventana sea menor que 860 px, la navegación DEBE pasar al menú a
+- RF-02.2 CUANDO el ancho de la ventana sea menor que 940 px, la navegación DEBE pasar al menú a
   pantalla completa existente (botón «Menú», cierre con «Cerrar», Escape o cualquier enlace).
 - RF-02.3 La página DEBE conservar el enlace «Saltar al contenido principal».
 
@@ -133,7 +133,8 @@ eventos con ventas**. Los demás datos del caso se verificaron en el repositorio
 línea el 2026-10-11 (constitución del 2026-09-18), 101 PR fusionados, 16 ADR, USD 6–12 al mes, una
 galería de 741 fotos y la CI de ~24 a ~11 minutos por cambio.
 
-Este cambio modifica RF-03, RF-04, RF-05, RF-07 y RF-09, y amplía el alcance a los PDF.
+Este cambio modifica RF-02.2 (el menú pasa de 860 a 940 px, porque la navegación suma un enlace y
+ya no entra), RF-03, RF-04, RF-05, RF-07 y RF-09, y amplía el alcance a los PDF.
 
 ### Requisitos funcionales
 
