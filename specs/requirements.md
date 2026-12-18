@@ -199,7 +199,15 @@ ya no entra), RF-03, RF-04, RF-05, RF-07 y RF-09, y amplía el alcance a los PDF
 - RF-19.2 La descripción, Open Graph y el JSON-LD DEBEN reflejar el sistema en producción y el stack
   nuevo, y el sitemap DEBE actualizar `lastmod`.
 
+#### RF-20 Imagen de previsualización
+
+- RF-20.1 `img/og-image.svg` y su PNG de 1200×630 DEBEN mostrar el caso en producción: la tarjeta de
+  `ericofotografias.com` con las fotos vendidas y sus datos, con las mismas cifras redondeadas que la
+  página (RF-13.2).
+- RF-20.2 La línea bajo el titular DEBE decir que el software está en producción con clientes reales.
+- RF-20.3 La versión de la dirección de la imagen DEBE subir a `?v=4` en `og:image` y
+  `twitter:image`, en español y en inglés, para que las redes no sigan mostrando la anterior.
+
 ### Fuera de este cambio
 
 - La página del caso completo y el GIF del recorrido (siguiente iteración).
-- La imagen de previsualización con el panel nuevo.

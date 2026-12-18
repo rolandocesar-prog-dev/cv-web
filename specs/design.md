@@ -136,3 +136,12 @@ CSS: un bloque «En producción» entre «Secciones» y «Ecosistema» (`.case-f
 
 Verificación: la de §8, más la cabecera entre 940 y 1000 px (la navegación con un enlace más no
 debe partirse ni empujar el botón de idioma).
+
+Imagen de previsualización (RF-20): la izquierda no cambia de lugar (disponibilidad, nombre,
+titular y cifras), con la línea «Software en producción con clientes reales.». El panel de la
+derecha deja la lista de repositorios y pasa a ser la tarjeta del caso: `ericofotografias.com` en la
+barra, «● en producción», **900+** grande con el acento, «fotos vendidas en más de 200 pedidos» y
+tres filas (en línea desde, eventos con ventas, costo al mes). El acento queda solo en 900+, como en
+la portada; las cifras de abajo siguen siendo 4 apps, 7 proyectos con CI y 1.000+ pruebas. Se
+exporta desde el SVG insertado en una página con Geist y Geist Mono de Google Fonts, capturada con
+Playwright a 1200×630 cuando `document.fonts` confirma las dos fuentes.

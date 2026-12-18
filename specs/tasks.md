@@ -43,6 +43,7 @@ las pantallas (RF-13.7).
 - [ ] 13. Testimonio de Erico (RF-13.6), cuando lo entregue.
 - [x] 14. Publicar: fusionar a `main` con el permiso de Erico (RF-13.7; lo dio el 2026-12-18);
       si se publica otro día, poner esa fecha en el `lastmod` del sitemap.
+- [ ] 15. Imagen de previsualización con el caso en producción y `?v=4` (RF-20).
 
 ## Fuera de este cambio
 
