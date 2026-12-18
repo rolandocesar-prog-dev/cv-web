@@ -5,11 +5,11 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta
             name="description"
-            content="Rolando César Vásquez Tavera — Full stack and mobile developer (Flutter, TypeScript, Python) with applied AI. 4 apps published on Google Play and the App Store. Tarija, Bolivia · remote."
+            content="Rolando César Vásquez Tavera — Full stack and mobile developer with applied AI. Runs a production platform that has sold more than 900 photos, and published 4 apps on Google Play and the App Store. Tarija, Bolivia · remote."
         />
         <meta
             name="keywords"
-            content="full stack developer, Flutter developer, mobile developer, React, TypeScript, NestJS, Python, PostgreSQL, Firebase, RAG, AI agents, QA, Tarija, Bolivia, remote"
+            content="full stack developer, Flutter developer, mobile developer, Next.js, React, TypeScript, NestJS, Python, PostgreSQL, Supabase, Firebase, Cloudflare, RAG, AI agents, QA, freelance, Tarija, Bolivia, remote"
         />
         <meta name="author" content="Rolando César Vásquez Tavera" />
         <meta name="theme-color" content="#0c0d0f" />
@@ -30,7 +30,7 @@
         <meta property="og:title" content="Rolando Vásquez — Full stack and mobile developer" />
         <meta
             property="og:description"
-            content="Flutter apps published on Google Play and the App Store, backends with TypeScript and Python, and applied AI with tests and CI. Based in Tarija, Bolivia, open to remote work."
+            content="Software in production with real customers, Flutter apps published on Google Play and the App Store, and applied AI with tests and CI. Based in Tarija, Bolivia, open to remote work."
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://rolandocesar-prog-dev.github.io/cv-web/en/" />
@@ -50,7 +50,7 @@
         <meta name="twitter:title" content="Rolando Vásquez — Full stack and mobile developer" />
         <meta
             name="twitter:description"
-            content="Flutter, TypeScript, Python and applied AI, with projects you can try."
+            content="Software in production with real customers, and open source projects you can try."
         />
         <meta
             name="twitter:image"
@@ -106,6 +106,7 @@
                     "Python",
                     "Docker",
                     "React",
+                    "Next.js",
                     "PHP",
                     "Java",
                     "Spring Boot",
@@ -113,6 +114,8 @@
                     "PostgreSQL",
                     "MySQL",
                     "Firebase",
+                    "Supabase",
+                    "Cloudflare",
                     "QA Testing",
                     "RAG",
                     "Model Context Protocol",
@@ -133,6 +136,7 @@
                 </a>
                 <nav class="nav" aria-label="Sections">
                     <ul class="nav__list mono">
+                        <li><a href="#production" class="nav__link">In production</a></li>
                         <li><a href="#projects" class="nav__link">Projects</a></li>
                         <li><a href="#apps" class="nav__link">Apps</a></li>
                         <li><a href="#skills" class="nav__link">Stack</a></li>
@@ -174,22 +178,26 @@
                 </li>
                 <li class="menu__item">
                     <span class="menu__num mono" aria-hidden="true">02</span
-                    ><a href="#projects" class="menu__link">Projects</a>
+                    ><a href="#production" class="menu__link">In production</a>
                 </li>
                 <li class="menu__item">
                     <span class="menu__num mono" aria-hidden="true">03</span
-                    ><a href="#apps" class="menu__link">Published apps</a>
+                    ><a href="#projects" class="menu__link">Projects</a>
                 </li>
                 <li class="menu__item">
                     <span class="menu__num mono" aria-hidden="true">04</span
-                    ><a href="#skills" class="menu__link">Stack</a>
+                    ><a href="#apps" class="menu__link">Published apps</a>
                 </li>
                 <li class="menu__item">
                     <span class="menu__num mono" aria-hidden="true">05</span
-                    ><a href="#education" class="menu__link">Background</a>
+                    ><a href="#skills" class="menu__link">Stack</a>
                 </li>
                 <li class="menu__item">
                     <span class="menu__num mono" aria-hidden="true">06</span
+                    ><a href="#education" class="menu__link">Background</a>
+                </li>
+                <li class="menu__item">
+                    <span class="menu__num mono" aria-hidden="true">07</span
                     ><a href="#contact" class="menu__link">Contact</a>
                 </li>
             </ul>
@@ -206,22 +214,21 @@
                     <div class="hero__text">
                         <p class="hero__status mono">
                             <span class="status-dot" aria-hidden="true"></span>
-                            Available for remote work · Tarija, Bolivia (UTC−4)
+                            Available for remote work and freelance projects · Tarija, Bolivia (UTC−4)
                         </p>
                         <h1 id="hero-title" class="hero__name">Rolando<br />Vásquez</h1>
                         <p class="hero__role">
                             Full stack and mobile developer · Applied&nbsp;AI
                         </p>
                         <p class="hero__pitch">
-                            Software with tests, CI and documented decisions, from requirements to production.
+                            Software in production with real customers: tests, CI and documented decisions, from requirements to operations.
                         </p>
                         <p class="hero__desc">
-                            I build apps with Flutter, web interfaces with React and backends with TypeScript and Python, with automated tests and CI from the first commit. I published 4 apps on Google Play and the App Store, and today I apply AI (RAG, agents and vision) to concrete problems. Based in
-                            <strong>Tarija, Bolivia</strong>, open to remote work.
+                            As a freelancer I designed, built and now run the platform an event photographer uses to sell photos: customers pick them, pay by QR code and receive them over WhatsApp, all from their phones. I published 4 Flutter apps on Google Play and the App Store, and I apply AI (RAG, agents and vision) in open source projects. Based in <strong>Tarija, Bolivia</strong>, open to remote work.
                         </p>
                         <div class="hero__cta">
-                            <a href="#projects" class="btn btn--primary">
-                                See projects
+                            <a href="#production" class="btn btn--primary">
+                                See the production case
                                 <svg class="icon" aria-hidden="true" focusable="false">
                                     <use href="../img/icons.svg#ui-arrow-right" />
                                 </svg>
@@ -249,19 +256,36 @@
                     <aside class="repo-status" aria-labelledby="repo-status-title">
                         <div class="repo-status__bar">
                             <p id="repo-status-title" class="repo-status__title">
-                                github.com/rolandocesar-prog-dev
+                                production and open source
                             </p>
                             <span class="repo-status__dots" aria-hidden="true">
                                 <span></span><span></span><span></span>
                             </span>
                         </div>
-                        <table class="repo-status__table">
+                        <table class="repo-status__table repo-status__table--prod">
                             <caption class="sr-only">
-                                Automated tests and CI for each project
+                                System in production with a real client
                             </caption>
                             <thead>
                                 <tr>
-                                    <th scope="col">Repository</th>
+                                    <th scope="col">In production</th>
+                                    <th scope="col">Online since</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">ericofotografias.com</th>
+                                    <td class="ci-pass">Oct 2026</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <table class="repo-status__table">
+                            <caption class="sr-only">
+                                Automated tests and CI for each open source project
+                            </caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Open source</th>
                                     <th scope="col" class="num">Tests</th>
                                     <th scope="col">CI</th>
                                 </tr>
@@ -305,8 +329,8 @@
                             </tbody>
                         </table>
                         <p class="repo-status__foot">
+                            <span>1 in production</span>
                             <span>7/7 repos green</span>
-                            <span>1,000+ tests</span>
                         </p>
                     </aside>
                 </div>
@@ -319,25 +343,159 @@
                         <span class="figure__label mono">Years of experience</span>
                     </li>
                     <li class="figure">
+                        <span class="figure__num figure__num--accent">900+</span>
+                        <span class="figure__label mono">Photos sold in production</span>
+                    </li>
+                    <li class="figure">
                         <span class="figure__num">4</span>
-                        <span class="figure__label mono">Published apps</span>
+                        <span class="figure__label mono">Apps published on app stores</span>
                     </li>
                     <li class="figure">
                         <span class="figure__num">7</span>
                         <span class="figure__label mono">Open source projects with CI</span>
                     </li>
                     <li class="figure">
-                        <span class="figure__num figure__num--accent">1,000+</span>
+                        <span class="figure__num">1,000+</span>
                         <span class="figure__label mono">Automated tests</span>
                     </li>
                 </ul>
+            </section>
+
+            <section id="production" class="section" aria-labelledby="production-title">
+                <div class="container">
+                    <div class="section__head reveal">
+                        <div class="section__heading">
+                            <p class="section__kicker mono">01 / in production</p>
+                            <h2 id="production-title" class="section__title">
+                                A system real customers use
+                            </h2>
+                        </div>
+                        <p class="section__lead">
+                            I am the only developer: I gathered the requirements with the client, designed it, built it, took it to production, and today I run and maintain it.
+                        </p>
+                    </div>
+
+                    <article class="featured reveal" aria-labelledby="project-erico">
+                        <div class="featured__body">
+                            <p class="card__area mono">
+                                Real client · Freelance · Aug 2026 — present
+                            </p>
+                            <h3 id="project-erico" class="featured__title">
+                                Erico Fotografías: event photo sales
+                            </h3>
+                            <p class="card__desc">
+                                Anyone who attended an event opens its gallery, picks watermarked photos, pays with the photographer's QR code and gets a WhatsApp link to download each photo without the watermark. No account and no app. The photographer creates the galleries and uploads the photos from a phone.
+                            </p>
+                            <p class="metric metric--lg">
+                                <span class="metric__num">900+</span>
+                                <span class="metric__label"
+                                    >photos sold in more than 200 paid orders since October 2026</span
+                                >
+                            </p>
+                            <dl class="case-facts mono">
+                                <div class="case-facts__item">
+                                    <dt>Online since</dt>
+                                    <dd>Oct 11, 2026, after 3 weeks of development</dd>
+                                </div>
+                                <div class="case-facts__item">
+                                    <dt>Events with sales</dt>
+                                    <dd>30+ in the first two months</dd>
+                                </div>
+                                <div class="case-facts__item">
+                                    <dt>Running cost</dt>
+                                    <dd>USD 6–12 a month</dd>
+                                </div>
+                                <div class="case-facts__item">
+                                    <dt>Changes shipped</dt>
+                                    <dd>100+ PRs · 16 decisions (ADRs)</dd>
+                                </div>
+                            </dl>
+                            <ul class="chips mono">
+                                <li>Next.js 16</li>
+                                <li>TypeScript</li>
+                                <li>Supabase · RLS</li>
+                                <li>Cloudflare R2 and Containers</li>
+                                <li>sharp</li>
+                                <li>Playwright</li>
+                            </ul>
+                            <ul class="card__links mono">
+                                <li>
+                                    <a
+                                        href="https://ericofotografias.com"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        >Visit the site <span aria-hidden="true">↗</span></a
+                                    >
+                                </li>
+                            </ul>
+                            <p class="card__demo">
+                                The code is the client's and stays private: I can walk you through it in an interview.
+                            </p>
+                        </div>
+                    </article>
+
+                    <div class="case-log reveal">
+                        <h3 class="rows__title mono">What happened in production</h3>
+                        <ul class="rows">
+                            <li class="row">
+                                <p class="row__label row__label--accent mono">Oct 11, 2026</p>
+                                <div class="row__body">
+                                    <p class="row__title">Online in three weeks</p>
+                                    <p class="row__desc">
+                                        The next day it already had 4 events and 488 real photos. Seeing them, the client found the watermark too subtle: it was made stronger, and the published photos were watermarked again without uploading them a second time.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="row">
+                                <p class="row__label mono">Nov 13, 2026</p>
+                                <div class="row__body">
+                                    <p class="row__title">
+                                        The host took the site down on the day of an event
+                                    </p>
+                                    <p class="row__desc">
+                                        Render suspended the service because it rejected Bolivian cards. I tried other providers, and by the 15th the site was running on Cloudflare with the same container.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="row">
+                                <p class="row__label mono">Nov 2026</p>
+                                <div class="row__body">
+                                    <p class="row__title">My own security review</p>
+                                    <p class="row__desc">
+                                        21 prioritized findings, with a staged plan to fix them. Since some galleries are from schools, search engines no longer index the photos, and private galleries by secret link were added, locked down in the database and not just in the pages.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="row">
+                                <p class="row__label mono">Nov 29, 2026</p>
+                                <div class="row__body">
+                                    <p class="row__title">
+                                        The client's feedback, resolved in two days
+                                    </p>
+                                    <p class="row__desc">
+                                        More legible text, QR payment on a single screen, a mosaic view, pinch to zoom and photos kept in upload order, tested on real phones.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="row">
+                                <p class="row__label mono">Dec 2026</p>
+                                <div class="row__body">
+                                    <p class="row__title">CI time, cut in half</p>
+                                    <p class="row__desc">
+                                        It used 1,835 of the 2,000 free minutes a month. Seven tweaks, measured one at a time, took it from ~24 to ~11 minutes per change.
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
             </section>
 
             <section id="ecosystem" class="section" aria-labelledby="ecosystem-title">
                 <div class="container">
                     <div class="section__head reveal">
                         <div class="section__heading">
-                            <p class="section__kicker mono">01 / case study</p>
+                            <p class="section__kicker mono">02 / ecosystem</p>
                             <h2 id="ecosystem-title" class="section__title">
                                 One inventory system, four connected projects
                             </h2>
@@ -392,7 +550,7 @@
                 <div class="container">
                     <div class="section__head reveal">
                         <div class="section__heading">
-                            <p class="section__kicker mono">02 / projects</p>
+                            <p class="section__kicker mono">03 / projects</p>
                             <h2 id="projects-title" class="section__title">
                                 Open source, measured, with demos
                             </h2>
@@ -697,7 +855,7 @@
                 <div class="container">
                     <div class="section__head reveal">
                         <div class="section__heading">
-                            <p class="section__kicker mono">03 / in production</p>
+                            <p class="section__kicker mono">04 / in app stores</p>
                             <h2 id="apps-title" class="section__title">Published apps</h2>
                         </div>
                         <p class="section__lead">
@@ -796,7 +954,7 @@
             <section id="skills" class="section" aria-labelledby="skills-title">
                 <div class="container split">
                     <div class="split__aside reveal">
-                        <p class="section__kicker mono">04 / stack</p>
+                        <p class="section__kicker mono">05 / stack</p>
                         <h2 id="skills-title" class="section__title">What I build with</h2>
                     </div>
                     <div class="split__main skill-groups reveal">
@@ -808,10 +966,13 @@
                                 <li>TypeScript</li>
                                 <li>JavaScript</li>
                                 <li>React</li>
+                                <li>Next.js</li>
                                 <li>NestJS</li>
                                 <li>Python</li>
                                 <li>PostgreSQL</li>
+                                <li>Supabase</li>
                                 <li>Firebase</li>
+                                <li>Cloudflare</li>
                                 <li>Docker</li>
                                 <li>Git and GitHub</li>
                             </ul>
@@ -834,7 +995,6 @@
                                 <li>Spring Boot</li>
                                 <li>PHP</li>
                                 <li>MySQL</li>
-                                <li>Supabase</li>
                             </ul>
                         </div>
                         <div class="skill-group">
@@ -860,7 +1020,7 @@
             <section id="education" class="section" aria-labelledby="education-title">
                 <div class="container split">
                     <div class="split__aside reveal">
-                        <p class="section__kicker mono">05 / background</p>
+                        <p class="section__kicker mono">06 / background</p>
                         <h2 id="education-title" class="section__title">
                             Education and other work
                         </h2>
@@ -963,7 +1123,7 @@
 
             <section id="contact" class="section contact" aria-labelledby="contact-title">
                 <div class="container">
-                    <p class="section__kicker mono reveal">06 / contact</p>
+                    <p class="section__kicker mono reveal">07 / contact</p>
                     <h2 id="contact-title" class="contact__title reveal">
                         Looking for a developer for your team?
                     </h2>

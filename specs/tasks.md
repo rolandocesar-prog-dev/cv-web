@@ -33,7 +33,7 @@ Rama `feat/caso-erico`. No se fusiona a `main` hasta que Erico autorice su nombr
 las pantallas (RF-13.7).
 
 - [x] 7. Specs del caso en producción y de la experiencia con fechas (RF-13 a RF-19).
-- [ ] 8. Sección «en producción» con el caso de Erico, portada, panel, cifras, orden y rótulos,
+- [x] 8. Sección «en producción» con el caso de Erico, portada, panel, cifras, orden y rótulos,
       stack y metadatos, en español e inglés (RF-13.1 a RF-13.5, RF-14, RF-15, RF-17, RF-19).
 - [ ] 9. Pantallas con datos de demostración en el caso (RF-13.4).
 - [ ] 10. Experiencia con fechas en la trayectoria, en español e inglés (RF-16).
