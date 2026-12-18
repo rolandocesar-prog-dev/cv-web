@@ -41,8 +41,8 @@ las pantallas (RF-13.7).
 - [x] 12. Verificación en escritorio y celular, en español e inglés (cabecera de 940 a 1000 px,
       axe, PDF) y README.
 - [ ] 13. Testimonio de Erico (RF-13.6), cuando lo entregue.
-- [ ] 14. Publicar: fusionar a `main` con el permiso de Erico (RF-13.7); si se publica otro día,
-      poner esa fecha en el `lastmod` del sitemap.
+- [x] 14. Publicar: fusionar a `main` con el permiso de Erico (RF-13.7; lo dio el 2026-12-18);
+      si se publica otro día, poner esa fecha en el `lastmod` del sitemap.
 
 ## Fuera de este cambio
 
