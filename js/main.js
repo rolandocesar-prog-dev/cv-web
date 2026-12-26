@@ -4,6 +4,7 @@
  */
 import { initHeaderScroll } from './modules/header.js';
 import { initMenu } from './modules/menu.js';
+import { initDemos } from './modules/demos.js';
 import { initReveal } from './modules/reveal.js';
 import { initYear } from './modules/year.js';
 import { initBackToTop } from './modules/back-to-top.js';
@@ -17,6 +18,7 @@ const ready = (fn) =>
 ready(() => {
   initHeaderScroll();
   initMenu();
+  initDemos();
   initReveal();
   initYear();
   initBackToTop();

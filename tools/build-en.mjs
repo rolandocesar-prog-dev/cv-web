@@ -94,7 +94,7 @@ swap(
 swap('data-label-open="Abrir menú"', 'data-label-open="Open menu"');
 swap('data-label-close="Cerrar menú"', 'data-label-close="Close menu"');
 // La página vive un nivel más abajo: los recursos propios suben uno.
-html = html.replace(/\b(href|src)="(css|img|js)\//g, '$1="../$2/');
+html = html.replace(/\b(href|src|srcset)="(css|img|js)\//g, '$1="../$2/');
 
 const stale = Object.keys(table).filter((key) => !used.has(key));
 if (untranslated.length > 0 || stale.length > 0) {

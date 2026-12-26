@@ -288,6 +288,295 @@
                 </ul>
             </section>
 
+            <section id="problems" class="section" aria-labelledby="problems-title">
+                <div class="container">
+                    <div class="section__head reveal">
+                        <h2 id="problems-title" class="section__title">
+                            ¿Te suena alguno de estos problemas?
+                        </h2>
+                        <p class="section__lead">
+                            Para cada uno ya construí una solución que puedes ver funcionando.
+                        </p>
+                    </div>
+
+                    <ul class="problems">
+                        <li class="problem problem--real reveal">
+                            <p class="problem__tag mono">Cliente real · en uso</p>
+                            <h3 class="problem__quote">«Vendo por WhatsApp y entrego a mano»</h3>
+                            <p class="problem__answer">
+                                Una tienda en la que tu cliente elige, paga con QR y descarga. Tú
+                                confirmas el pago y el sistema arma la entrega.
+                            </p>
+                            <p class="problem__links">
+                                <a href="#production">Ver el caso completo</a>
+                            </p>
+                        </li>
+                        <li class="problem problem--real reveal">
+                            <p class="problem__tag mono">Clientes reales · en tiendas</p>
+                            <h3 class="problem__quote">
+                                «Necesito mi app en Google Play y App Store»
+                            </h3>
+                            <p class="problem__answer">
+                                La desarrollo y me encargo de publicarla. Ya lo hice con cuatro apps
+                                de reparto y transporte.
+                            </p>
+                            <p class="problem__links"><a href="#apps">Ver las apps</a></p>
+                        </li>
+                        <li class="problem reveal">
+                            <p class="problem__tag mono">Demostración</p>
+                            <h3 class="problem__quote">«Se me cruzan las reservas»</h3>
+                            <p class="problem__answer">
+                                Una agenda en línea para canchas, consultorios o salones: dos
+                                personas no pueden tomar el mismo horario.
+                            </p>
+                            <p class="problem__links">
+                                <a href="img/demo-reservas.gif" data-demo="demo-bookings"
+                                    >Ver la demostración<span class="sr-only"> de reservas</span></a
+                                >
+                            </p>
+                        </li>
+                        <li class="problem reveal">
+                            <p class="problem__tag mono">Demostración</p>
+                            <h3 class="problem__quote">«El stock nunca cuadra»</h3>
+                            <p class="problem__answer">
+                                Un inventario que guarda quién movió qué y cuándo, y no deja sacar
+                                lo que no hay.
+                            </p>
+                            <p class="problem__links">
+                                <a href="img/demo-inventario.gif" data-demo="demo-stock"
+                                    >Ver la demostración<span class="sr-only">
+                                        de inventario</span
+                                    ></a
+                                >
+                            </p>
+                        </li>
+                        <li class="problem reveal">
+                            <p class="problem__tag mono">Demostración</p>
+                            <h3 class="problem__quote">«Perdemos horas pasando facturas»</h3>
+                            <p class="problem__answer">
+                                Le tomas una foto a la factura, la inteligencia artificial la lee y
+                                tú apruebas antes de que se registre.
+                            </p>
+                            <p class="problem__links">
+                                <a href="img/demo-facturas.gif" data-demo="demo-invoices"
+                                    >Ver la demostración<span class="sr-only"> de facturas</span></a
+                                >
+                            </p>
+                        </li>
+                        <li class="problem reveal">
+                            <p class="problem__tag mono">Demostración</p>
+                            <h3 class="problem__quote">«Respondemos lo mismo todo el día»</h3>
+                            <p class="problem__answer">
+                                Un asistente que responde con tus propios documentos, te muestra de
+                                dónde sacó cada respuesta y avisa cuando no sabe.
+                            </p>
+                            <p class="problem__links">
+                                <a href="img/demo-rag.gif" data-demo="demo-assistant"
+                                    >Ver la demostración<span class="sr-only">
+                                        del asistente</span
+                                    ></a
+                                >
+                            </p>
+                        </li>
+                    </ul>
+
+                    <div class="problems__other reveal">
+                        <p>
+                            ¿El tuyo no está en la lista, o no sabes por dónde empezar?
+                            <span>Cuéntamelo con tus palabras y lo vemos juntos.</span>
+                        </p>
+                        <a
+                            href="https://wa.me/59178249575?text=Hola%20Rolando%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20resolver%20esto%20en%20mi%20negocio%3A%20"
+                            class="btn btn--primary btn--lg"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <svg class="icon" aria-hidden="true" focusable="false">
+                                <use href="img/icons.svg#ui-message-circle" />
+                            </svg>
+                            Escríbeme por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <dialog
+                    id="demo-bookings"
+                    class="demo demo--phone"
+                    aria-labelledby="demo-bookings-title"
+                >
+                    <div class="demo__head">
+                        <h3 id="demo-bookings-title" class="demo__title">
+                            Una agenda que no se cruza
+                        </h3>
+                        <form method="dialog">
+                            <button type="submit" class="btn btn--ghost btn--sm">Cerrar</button>
+                        </form>
+                    </div>
+                    <div class="demo__body">
+                        <img
+                            class="demo__media"
+                            src="img/demo-reservas.gif"
+                            width="390"
+                            height="780"
+                            loading="lazy"
+                            alt="App de reservas: una persona reserva la cancha a las 10:00, ese horario queda tachado para los demás y el negocio la ve en las reservas del día"
+                        />
+                        <div class="demo__text">
+                            <ul class="demo__points">
+                                <li>Tu cliente elige el día y la hora desde su celular.</li>
+                                <li>
+                                    Cuando alguien reserva las 10:00, ese horario queda ocupado para
+                                    los demás.
+                                </li>
+                                <li>
+                                    Tú ves las reservas del día. Si cancelas una, tu cliente ve el
+                                    motivo.
+                                </li>
+                            </ul>
+                            <p class="demo__note">Es una demostración con datos de ejemplo.</p>
+                            <a
+                                href="https://turnos-rv-portafolio.web.app"
+                                class="btn btn--ghost"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Probar la agenda <span aria-hidden="true">↗</span></a
+                            >
+                        </div>
+                    </div>
+                </dialog>
+
+                <dialog id="demo-stock" class="demo" aria-labelledby="demo-stock-title">
+                    <div class="demo__head">
+                        <h3 id="demo-stock-title" class="demo__title">Un inventario que cuadra</h3>
+                        <form method="dialog">
+                            <button type="submit" class="btn btn--ghost btn--sm">Cerrar</button>
+                        </form>
+                    </div>
+                    <div class="demo__body">
+                        <picture>
+                            <source
+                                media="(width < 700px)"
+                                srcset="img/demo-inventario-celular.gif"
+                                width="440"
+                                height="440"
+                            />
+                            <img
+                                class="demo__media"
+                                src="img/demo-inventario.gif"
+                                width="880"
+                                height="576"
+                                loading="lazy"
+                                alt="Panel de inventario de una ferretería: se registra una entrada de pintura, el stock pasa de 7 a 12 y una salida de 500 unidades se rechaza"
+                            />
+                        </picture>
+                        <div class="demo__text">
+                            <ul class="demo__points">
+                                <li>
+                                    Buscas un producto y ves cuánto queda. Los que están por
+                                    acabarse aparecen marcados.
+                                </li>
+                                <li>
+                                    Cada entrada y cada salida guarda la fecha, el motivo y quién la
+                                    hizo.
+                                </li>
+                                <li>
+                                    Si alguien intenta sacar 500 unidades y quedan 12, el sistema no
+                                    lo permite y explica por qué.
+                                </li>
+                            </ul>
+                            <p class="demo__note">
+                                Para probarlo, entra con «Usar la cuenta de demostración». La
+                                primera carga puede tardar medio minuto.
+                            </p>
+                            <a
+                                href="https://rolandocesar-prog-dev.github.io/inventory-web-react/"
+                                class="btn btn--ghost"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Probar el inventario <span aria-hidden="true">↗</span></a
+                            >
+                        </div>
+                    </div>
+                </dialog>
+
+                <dialog id="demo-invoices" class="demo" aria-labelledby="demo-invoices-title">
+                    <div class="demo__head">
+                        <h3 id="demo-invoices-title" class="demo__title">
+                            De la foto al inventario
+                        </h3>
+                        <form method="dialog">
+                            <button type="submit" class="btn btn--ghost btn--sm">Cerrar</button>
+                        </form>
+                    </div>
+                    <div class="demo__body">
+                        <picture>
+                            <source
+                                media="(width < 700px)"
+                                srcset="img/demo-facturas-celular.gif"
+                                width="333"
+                                height="720"
+                            />
+                            <img
+                                class="demo__media"
+                                src="img/demo-facturas.gif"
+                                width="1033"
+                                height="753"
+                                loading="lazy"
+                                alt="Escáner de facturas: a partir de la foto, la app reconoce dos productos, marca uno que no está en el catálogo y registra las entradas aprobadas"
+                            />
+                        </picture>
+                        <div class="demo__text">
+                            <ul class="demo__points">
+                                <li>La app lee la foto y busca cada producto en tu catálogo.</li>
+                                <li>
+                                    Lo que no reconoce te lo marca, para que elijas el producto o lo
+                                    quites.
+                                </li>
+                                <li>Nada se registra hasta que tú lo apruebas.</li>
+                            </ul>
+                            <p class="demo__note">
+                                La factura y la empresa de la demostración son ficticias.
+                            </p>
+                        </div>
+                    </div>
+                </dialog>
+
+                <dialog id="demo-assistant" class="demo" aria-labelledby="demo-assistant-title">
+                    <div class="demo__head">
+                        <h3 id="demo-assistant-title" class="demo__title">
+                            Un asistente que responde con tus documentos
+                        </h3>
+                        <form method="dialog">
+                            <button type="submit" class="btn btn--ghost btn--sm">Cerrar</button>
+                        </form>
+                    </div>
+                    <div class="demo__body">
+                        <img
+                            class="demo__media"
+                            src="img/demo-rag.gif"
+                            width="960"
+                            height="720"
+                            loading="lazy"
+                            alt="Asistente de documentación: responde una pregunta mostrando sus fuentes y, ante otra que no está en los documentos, dice que no encontró información"
+                        />
+                        <div class="demo__text">
+                            <ul class="demo__points">
+                                <li>
+                                    Le preguntan algo y responde con lo que dicen tus documentos:
+                                    precios, horarios o condiciones.
+                                </li>
+                                <li>Muestra de dónde sacó cada respuesta.</li>
+                                <li>Si no encuentra la respuesta en tus documentos, lo dice.</li>
+                            </ul>
+                            <p class="demo__note">
+                                En esta demostración responde con un manual técnico público. En tu
+                                negocio usaría tus documentos.
+                            </p>
+                        </div>
+                    </div>
+                </dialog>
+            </section>
+
             <section id="production" class="section" aria-labelledby="production-title">
                 <div class="container">
                     <div class="section__head reveal">
