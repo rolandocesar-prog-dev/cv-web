@@ -225,15 +225,11 @@ strong {
     padding: 0 24px;
 }
 
-.text-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
+.btn--sm {
     min-height: 44px;
-    padding: 0 8px;
-    color: var(--text-muted);
-    font-size: 13px;
-    text-decoration: none;
+    padding: 0 14px;
+    font-size: 14px;
+    white-space: nowrap;
 }
 
 /* ============================================================
@@ -258,7 +254,7 @@ strong {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
+    gap: 12px 24px;
     min-height: 64px;
 }
 
@@ -271,6 +267,7 @@ strong {
     font-weight: 600;
     letter-spacing: -0.01em;
     text-decoration: none;
+    white-space: nowrap;
 }
 
 .logo__mark {
@@ -304,13 +301,17 @@ strong {
 .header__actions {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 8px;
+}
+
+.header .lang-switch {
+    display: none;
 }
 
 .lang-switch {
     display: inline-flex;
     align-items: center;
-    min-height: 36px;
+    min-height: 44px;
     padding: 0 12px;
     border: 1px solid var(--line-strong);
     border-radius: var(--radius-sm);
@@ -331,13 +332,6 @@ strong {
     cursor: pointer;
 }
 
-.menu-toggle__label {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-}
-
 .menu-toggle__bars {
     display: flex;
     flex-direction: column;
@@ -352,9 +346,24 @@ strong {
     background: var(--text);
 }
 
-@media (width >= 940px) {
+/* Por debajo de 370px solo cabe el nombre, sin la marca «rv». */
+@media (width < 370px) {
+    .logo__mark {
+        display: none;
+    }
+}
+
+@media (width >= 1000px) {
     .nav {
         display: block;
+    }
+
+    .header__actions {
+        gap: 12px;
+    }
+
+    .header .lang-switch {
+        display: inline-flex;
     }
 
     .menu-toggle {
@@ -422,16 +431,8 @@ strong {
 }
 
 .menu__item {
-    display: flex;
-    align-items: baseline;
-    gap: 20px;
     padding: 12px 0;
     border-bottom: 1px solid var(--line);
-}
-
-.menu__num {
-    font-size: 12px;
-    color: var(--accent);
 }
 
 .menu__link {
@@ -445,13 +446,14 @@ strong {
 .menu__footer {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 12px 24px;
     margin-top: 32px;
     font-size: 13px;
     color: var(--text-muted);
 }
 
-.menu__footer a {
+.menu__footer a:not(.lang-switch) {
     color: var(--text-muted);
 }
 
@@ -470,16 +472,16 @@ strong {
 .hero__inner {
     display: flex;
     flex-wrap: wrap;
-    align-items: flex-start;
-    gap: 56px;
-    padding-block: clamp(56px, 9vw, 120px) clamp(48px, 7vw, 96px);
+    align-items: center;
+    gap: 48px 56px;
+    padding-block: clamp(40px, 5.5vw, 80px) clamp(40px, 5vw, 72px);
 }
 
 .hero__text {
     display: flex;
-    flex: 999 1 520px;
+    flex: 999 1 540px;
     flex-direction: column;
-    gap: 24px;
+    gap: 22px;
     min-width: 0;
 }
 
@@ -500,31 +502,26 @@ strong {
     box-shadow: 0 0 0 4px var(--accent-ring);
 }
 
-.hero__name {
-    font-size: clamp(3rem, 7.5vw, 6.5rem);
+/* La promesa va en dos tiempos: el problema del visitante y, más tenue, la respuesta. */
+.hero__promise {
+    font-size: clamp(2.125rem, 4.5vw, 4rem);
     font-weight: 600;
-    letter-spacing: -0.045em;
-    line-height: 0.95;
-}
-
-.hero__role {
-    font-size: clamp(1.25rem, 2.2vw, 1.75rem);
-    letter-spacing: -0.02em;
-    line-height: 1.3;
-}
-
-.hero__pitch {
-    max-width: 34ch;
-    font-size: clamp(1.125rem, 1.8vw, 1.375rem);
-    line-height: 1.4;
-    letter-spacing: -0.01em;
-    color: var(--text-muted);
+    letter-spacing: -0.04em;
+    line-height: 1.04;
     text-wrap: balance;
 }
 
-.hero__desc {
-    max-width: 60ch;
+.hero__promise-answer {
+    display: block;
+    margin-top: 0.22em;
     color: var(--text-muted);
+}
+
+.hero__proof {
+    max-width: 54ch;
+    font-size: clamp(1.0625rem, 1.4vw, 1.1875rem);
+    line-height: 1.55;
+    color: var(--text-soft);
     text-wrap: pretty;
 }
 
@@ -536,118 +533,49 @@ strong {
     margin-top: 4px;
 }
 
-/* Panel «estado de los repositorios» */
-.repo-status {
+@media (width < 600px) {
+    .hero__cta .btn {
+        flex: 1 1 100%;
+    }
+}
+
+/* Dos teléfonos con pantallas del sistema de un cliente; el segundo, un poco más abajo. */
+.phones {
     flex: 1 1 360px;
     max-width: 460px;
     min-width: 0;
-    overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: var(--bg-raised);
-    font-family: var(--font-mono);
+    margin: 0 auto;
+}
+
+.phones__row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: clamp(12px, 2vw, 20px);
+}
+
+.phone {
+    flex: 0 1 210px;
+    min-width: 0;
+    padding: 6px;
+    border: 1px solid var(--line-strong);
+    border-radius: 28px;
+    background: #050506;
+}
+
+.phone:nth-child(2) {
+    margin-top: 48px;
+}
+
+.phone img {
+    border-radius: 22px;
+}
+
+.phones figcaption {
+    margin-top: 18px;
     font-size: 13px;
-}
-
-.repo-status__bar,
-.repo-status__foot {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 12px 16px;
+    text-align: center;
     color: var(--text-muted);
-}
-
-.repo-status__bar {
-    border-bottom: 1px solid var(--line);
-}
-
-.repo-status__foot {
-    border-top: 1px solid var(--line);
-}
-
-.repo-status__title {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-}
-
-.repo-status__dots {
-    display: flex;
-    gap: 6px;
-}
-
-.repo-status__dots span {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--line-strong);
-}
-
-.repo-status__table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-.repo-status__table th,
-.repo-status__table td {
-    padding: 7px 0 7px 16px;
-    text-align: left;
-    white-space: nowrap;
-}
-
-.repo-status__table thead th {
-    padding-block: 10px;
-    border-bottom: 1px solid var(--line);
-    font-size: 11px;
-    font-weight: 400;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--text-faint);
-}
-
-.repo-status__table tbody th {
-    width: 100%;
-    max-width: 0;
-    overflow: hidden;
-    font-weight: 400;
-    text-overflow: ellipsis;
-    color: var(--text-soft);
-}
-
-.repo-status__table tbody tr:first-child > * {
-    padding-top: 12px;
-}
-
-.repo-status__table tbody tr:last-child > * {
-    padding-bottom: 12px;
-}
-
-.repo-status__table tr > :last-child {
-    padding-right: 16px;
-}
-
-.repo-status__table .num {
-    text-align: right;
-}
-
-/* Dos tablas: el sistema en producción arriba y los repos abiertos abajo. */
-.repo-status__table + .repo-status__table {
-    border-top: 1px solid var(--line);
-}
-
-.repo-status__table--prod tbody th {
-    color: var(--text);
-}
-
-.ci-pass {
-    color: var(--accent);
-}
-
-.ci-pass::before {
-    content: '●' / '';
-    margin-right: 6px;
 }
 
 /* ============================================================
@@ -660,21 +588,27 @@ strong {
 
 .figures__list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     column-gap: 24px;
     margin-block: 0;
     list-style: none;
+}
+
+@media (width >= 880px) {
+    .figures__list {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
 .figure {
     display: flex;
     flex-direction: column;
     gap: 6px;
-    padding-block: 28px;
+    padding-block: clamp(18px, 2.4vw, 28px);
 }
 
 .figure__num {
-    font-size: 2.75rem;
+    font-size: clamp(1.875rem, 1.2rem + 2.6vw, 2.75rem);
     font-weight: 600;
     letter-spacing: -0.04em;
     line-height: 1;
@@ -685,7 +619,9 @@ strong {
 }
 
 .figure__label {
-    font-size: 13px;
+    max-width: 26ch;
+    font-size: 15px;
+    line-height: 1.4;
     color: var(--text-muted);
 }
 
@@ -794,48 +730,6 @@ strong {
 .case-facts dd {
     margin: 0;
     color: var(--text-soft);
-}
-
-/* Dos teléfonos con capturas del sistema; el segundo, un poco más abajo. */
-.featured__media.phones {
-    flex-direction: column;
-    gap: 18px;
-}
-
-.phones__row {
-    display: flex;
-    align-items: flex-start;
-    justify-content: center;
-    gap: clamp(12px, 2vw, 20px);
-    width: 100%;
-}
-
-.phone {
-    flex: 0 1 210px;
-    min-width: 0;
-    padding: 6px;
-    border: 1px solid var(--line-strong);
-    border-radius: 28px;
-    background: #050506;
-}
-
-.phone:nth-child(2) {
-    margin-top: 48px;
-}
-
-.featured__media .phone img {
-    display: block;
-    height: auto;
-    border: 0;
-    border-radius: 22px;
-}
-
-.phones figcaption {
-    max-width: 46ch;
-    font-size: 13px;
-    color: var(--text-faint);
-    text-align: center;
-    text-wrap: pretty;
 }
 
 .case-log {
