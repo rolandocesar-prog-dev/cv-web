@@ -88,6 +88,7 @@ swap(
 );
 swap('href="CV_Rolando_Vasquez_Tavera.pdf"', 'href="../CV_Rolando_Vasquez_Tavera_EN.pdf"');
 swap('subject=Oportunidad%20laboral', 'subject=Job%20opportunity');
+swap('subject=Consulta%20para%20mi%20negocio', 'subject=Question%20about%20my%20business');
 swap(
   'text=Hola%20Rolando%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20resolver%20esto%20en%20mi%20negocio%3A%20',
   'text=Hi%20Rolando%2C%20I%20saw%20your%20page%20and%20I%20want%20to%20fix%20this%20in%20my%20business%3A%20',

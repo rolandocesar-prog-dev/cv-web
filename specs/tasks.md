@@ -54,7 +54,7 @@ revise la página. Cada tarea deja `en/index.html` al día (RF-29.1).
 - [x] 17. Cabecera, portada, cifras y metadatos (RF-21.3, RF-22, RF-23, RF-24, RF-29.2).
 - [x] 18. Problemas con sus demostraciones (RF-25).
 - [x] 19. Caso de Erico, antes y ahora, y apps (RF-26).
-- [ ] 20. Cómo trabajo y contacto (RF-27, RF-22.3).
+- [x] 20. Cómo trabajo y contacto (RF-27, RF-22.3).
 - [ ] 21. Parte técnica en lista compacta y orden final (RF-21.2, RF-28).
 - [ ] 22. Imagen de previsualización con la promesa y `?v=5` (RF-29.3).
 - [ ] 23. Verificación en escritorio y celular, en español e inglés, y README.
