@@ -1,4 +1,4 @@
-# Estilo del generador del PDF (tools/generar_cv_pdf.py).
+# Estilo de los scripts de Python de tools/.
 line-length = 100
 target-version = "py312"
 

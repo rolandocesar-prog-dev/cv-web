@@ -1,6 +1,8 @@
 # Portfolio — Rolando César Vásquez Tavera
 
-Sitio estático de CV / portfolio. HTML semántico, CSS moderno con tokens y JavaScript en módulos ES, sin frameworks ni build.
+Sitio estático de portfolio y CV. HTML semántico, CSS moderno con tokens y JavaScript en módulos ES, sin frameworks ni build.
+
+La página le habla primero a quien tiene un negocio: qué problemas resuelvo, un caso real, cómo trabajo y el contacto por WhatsApp. La parte técnica (CV, proyectos, stack y trayectoria) va después del contacto.
 
 Dirección visual «Dossier técnico»: tema oscuro, Geist + Geist Mono y un solo acento ámbar. Los requisitos, el diseño y el plan de cada cambio están en [`specs/`](./specs).
 
@@ -20,13 +22,13 @@ cv-web/
 ├── css/styles.css
 ├── js/
 │   ├── main.js
-│   └── modules/         (header, menú, revelado, año, volver arriba, banner)
+│   └── modules/         (header, menú, demostraciones, revelado, año, volver arriba, banner)
 ├── img/
 │   ├── icons.svg        (sprite SVG)
 │   ├── icons-src/       (SVG fuente para regenerar el sprite)
 │   ├── og-image.png     (previsualización al compartir)
 │   ├── og-image.svg     (fuente editable del PNG)
-│   ├── demo-rag.gif     (demo del asistente RAG, copia de su repositorio)
+│   ├── demo-*.gif       (demostraciones de «Qué resuelvo»; ver más abajo)
 │   ├── erico-galeria.webp (pantalla del caso en producción, con datos de demostración)
 │   ├── erico-pago.webp  (pantalla de pago del mismo caso)
 │   ├── perfil-web.webp  (foto del JSON-LD)
@@ -36,6 +38,7 @@ cv-web/
 │   ├── en.json           (traducciones de la página)
 │   ├── generar_cv_pdf.py (genera los dos PDF del CV)
 │   ├── cv_en.py          (contenido en inglés del PDF)
+│   ├── recortar_demos.py (prepara las demostraciones desde los otros repositorios)
 │   └── requirements.txt
 ├── specs/                (requisitos, diseño y tareas de cada cambio)
 ├── CV_Rolando_Vasquez_Tavera.pdf
@@ -63,18 +66,31 @@ npm run build:en
 El script falla si queda un texto en español sin traducir o una traducción que ya no se usa, y el
 CI comprueba con `npm run check:en` que `en/index.html` esté al día.
 
+## Demostraciones
+
+Cuatro de los problemas de «Qué resuelvo» abren una demostración en un `<dialog>` de la misma página
+(`js/modules/demos.js`). Sin JavaScript, el enlace abre la imagen.
+
+`demo-rag.gif` es una copia de la demo de su repositorio. Las demás salen de los repositorios de
+inventario, facturas y reservas, sin los rótulos para técnicos y con una versión recortada para
+celular. Para volver a generarlas, con esos repositorios en la carpeta de al lado:
+
+```bash
+tools/.venv/Scripts/python tools/recortar_demos.py ..
+```
+
 ## Caso en producción
 
-La sección «en producción» muestra Erico Fotografías, el sistema de un cliente real. Su código es
-privado: aquí solo hay texto y dos pantallas.
+La sección «Caso real» muestra Erico Fotografías, el sistema de un cliente. Su código es privado:
+aquí solo hay texto y dos pantallas.
 
 - Las pantallas (`img/erico-*.webp`, 780×1688) salen del sistema corriendo en local con los datos
   de demostración del proyecto. **Nunca se usan fotos de las galerías reales**: muchas son de
   colegios.
 - Las cifras salen de la base de producción y se publican redondeadas hacia abajo (900+ fotos
   vendidas, 200+ pedidos, 30+ eventos con ventas), porque puede haber pedidos de prueba. Están en
-  la portada, en la sección del caso, en `tools/en.json` y en los dos PDF: al actualizarlas,
-  cambia todos esos lugares.
+  la portada, en la sección del caso, en `tools/en.json`, en `img/og-image.svg` y en los dos PDF:
+  al actualizarlas, cambia todos esos lugares.
 
 ## CV en PDF
 
@@ -92,9 +108,9 @@ tools/.venv/Scripts/python tools/generar_cv_pdf.py
 
 `img/og-image.png` (1200×630) es la que usan LinkedIn, WhatsApp y X. `img/og-image.svg` es su fuente editable: tras cambiarla, vuelve a exportarla a PNG a 1200×630 con las fuentes Geist y Geist Mono disponibles (por ejemplo, abriéndola en un navegador con las fuentes instaladas y capturándola con Playwright); sin ellas el texto cambia de tipografía.
 
-Las redes guardan la imagen según su dirección: al cambiarla, sube también la versión `?v=N` de `og:image` y `twitter:image` en `index.html` (hoy `?v=4`) y vuelve a generar la versión en inglés; si no, LinkedIn sigue mostrando la anterior. Para refrescarla en LinkedIn: [Post Inspector](https://www.linkedin.com/post-inspector/).
+Las redes guardan la imagen según su dirección: al cambiarla, sube también la versión `?v=N` de `og:image` y `twitter:image` en `index.html` (hoy `?v=5`) y vuelve a generar la versión en inglés; si no, LinkedIn sigue mostrando la anterior. Para refrescarla en LinkedIn: [Post Inspector](https://www.linkedin.com/post-inspector/).
 
-Las cifras de pruebas del panel de la portada y de las tarjetas están escritas en `index.html`: si cambia el número de pruebas de un proyecto, actualiza las dos y el total de la sección de cifras.
+El número de pruebas de cada proyecto está escrito en la lista técnica de `index.html` y en `tools/en.json`: si cambia, actualiza los dos y vuelve a generar la versión en inglés.
 
 ## Licencia
 

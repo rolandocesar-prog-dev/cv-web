@@ -179,6 +179,14 @@ main#main
 footer.footer
 ```
 
+Demostraciones: `tools/recortar_demos.py` prepara los GIF desde los otros repositorios. Los de
+inventario y facturas tienen una versión para celular (`source` de `picture`, por debajo de 700 px)
+con el detalle que importa en cada paso, porque la de escritorio no se lee en una pantalla angosta.
+
+Cabecera: navegación desde 1000 px; por debajo, el idioma pasa al menú. Por debajo de 380 px se
+oculta la marca «rv» y el botón se angosta, para que entren el nombre, el botón y el menú también en
+inglés.
+
 CSS: desaparecen los bloques del panel de repositorios, los datos del caso, el ecosistema, las
 tarjetas de proyecto y los estilos de portada sin uso; se agregan «Problemas», «Demostraciones»,
 «Cómo trabajo» y «Lista técnica». La cabecera cambia de menú a navegación en el ancho en que caben

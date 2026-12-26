@@ -246,7 +246,8 @@ cifras), RF-05 y RF-06 (ecosistema y proyectos), RF-07, RF-10, RF-13, RF-15 y RF
 - RF-21.2 El orden DEBE ser: portada, cifras, problemas, caso real, apps, cómo trabajo, contacto y,
   después, la parte técnica (proyectos, stack y trayectoria).
 - RF-21.3 Las secciones NO se numeran. La navegación y el menú DEBEN mostrar «Qué resuelvo»,
-  «Casos», «Cómo trabajo», «Contacto» y «CV y código».
+  «Casos», «Cómo trabajo», «Contacto» y «CV y código». CUANDO la ventana mida menos de 1000 px, la
+  navegación DEBE pasar al menú (antes 940 px, RF-02.2), con el cambio de idioma dentro de él.
 
 #### RF-22 Contacto por WhatsApp
 
@@ -303,7 +304,8 @@ cifras), RF-05 y RF-06 (ecosistema y proyectos), RF-07, RF-10, RF-13, RF-15 y RF
 - RF-28.1 Después del contacto, `#projects` DEBE presentarse a equipos técnicos y reclutadores, con
   el CV en PDF, el correo con el asunto prellenado, GitHub y LinkedIn.
 - RF-28.2 El caso de Erico (código privado) y los 7 proyectos abiertos DEBEN mostrarse en una lista
-  compacta: qué demuestra cada uno, su número de pruebas, su stack y sus enlaces.
+  compacta: qué demuestra cada uno, su stack y sus enlaces, con el número de pruebas de cada
+  proyecto abierto.
 - RF-28.3 La API DEBE conservar su cuenta de demostración pública.
 - RF-28.4 La entrada de Radio Móvil Andaluz DEBE describir solo el desarrollo del
   sistema.
