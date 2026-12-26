@@ -230,7 +230,7 @@ Datos confirmados por Rolando el 2026-12-25:
   el cliente recién veía la foto impresa, sin poder elegir antes.
 - De Radio Móvil Andaluz se muestra el desarrollo del sistema.
 - Cobra por etapas, según cada entrega; no trabaja con precio cerrado. Después de publicar hay un
-  tiempo de garantía, y mantenimiento opcional que se cobra aparte.
+  tiempo de garantía (**un mes**), y mantenimiento opcional que se cobra aparte.
 - Su servicio incluye el análisis y el asesoramiento completo al negocio, no solo el desarrollo.
 
 Este cambio modifica el público de la página, RF-02 (navegación), RF-03 y RF-14 (portada y
@@ -297,7 +297,8 @@ cifras), RF-05 y RF-06 (ecosistema y proyectos), RF-07, RF-10, RF-13, RF-15 y RF
 - RF-27.1 `#process` DEBE explicar el servicio en cinco pasos: análisis del negocio, plan por
   etapas, construcción con pruebas del cliente, publicación con garantía y acompañamiento.
 - RF-27.2 DEBE decir que se cobra por etapas según cada entrega y que el mantenimiento se cobra
-  aparte. MIENTRAS Rolando no los defina, NO DEBE mostrar precios ni la duración de la garantía.
+  aparte, y que la garantía dura un mes desde la publicación. MIENTRAS Rolando no los defina, NO
+  DEBE mostrar precios.
 
 #### RF-28 Parte técnica (modifica RF-05, RF-06 y RF-10)
 
