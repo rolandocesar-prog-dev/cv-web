@@ -47,8 +47,8 @@ las pantallas (RF-13.7).
 
 ## Hito D — El portafolio le habla al negocio (2026-12-25)
 
-Rama `feat/enfoque-negocio`. No se publica hasta que Erico confirme el relato de RF-26.3 y Rolando
-revise la página. Cada tarea deja `en/index.html` al día (RF-29.1).
+Rama `feat/enfoque-negocio`, publicada el 2026-12-26 con la confirmación de Erico (RF-26.3) y el
+permiso de Rolando. Cada tarea deja `en/index.html` al día (RF-29.1).
 
 - [x] 16. Specs del cambio de enfoque (RF-21 a RF-29).
 - [x] 17. Cabecera, portada, cifras y metadatos (RF-21.3, RF-22, RF-23, RF-24, RF-29.2).
@@ -58,8 +58,8 @@ revise la página. Cada tarea deja `en/index.html` al día (RF-29.1).
 - [x] 21. Parte técnica en lista compacta y orden final (RF-21.2, RF-28).
 - [x] 22. Imagen de previsualización con la promesa y `?v=5` (RF-29.3).
 - [x] 23. Verificación en escritorio y celular, en español e inglés, y README.
-- [ ] 24. Publicar con el permiso de Rolando y de Erico; ese día, `lastmod` del sitemap. Rolando
-      aprobó los textos el 2026-12-25; falta la confirmación de Erico (RF-26.3).
+- [x] 24. Publicar con el permiso de Rolando y de Erico; ese día, `lastmod` del sitemap. Rolando
+      aprobó los textos el 2026-12-25 y avisó de la confirmación de Erico el 2026-12-26.
 - [x] 25. Demostración del asistente con una ferretería ficticia, también en celular (RF-25.5), y su
       número de pruebas al día.
 
