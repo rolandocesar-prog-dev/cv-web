@@ -874,51 +874,202 @@ html:has(.demo[open]) {
 }
 
 /* ============================================================
-   En producción
+   Caso real: antes y ahora
    ============================================================ */
 
-/* Datos del caso: celdas con líneas de 1px (el fondo asoma por el gap). Columnas fijas para
-   que nunca quede una celda vacía. */
-.case-facts {
+.compare {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1px;
-    margin: 0;
-    overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: var(--radius-sm);
-    background: var(--line);
-    font-size: 13px;
+    grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+    gap: 16px;
 }
 
-@media (width >= 480px) {
-    .case-facts {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-.case-facts__item {
+.compare__side {
     display: flex;
     flex-direction: column;
-    gap: 2px;
-    padding: 12px 14px;
+    gap: 16px;
+    padding: 26px 24px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
     background: var(--bg-card);
+    color: var(--text-muted);
 }
 
-.case-facts dt {
-    font-size: 11px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+.compare__side--now {
+    border-color: rgb(240 180 80 / 0.45);
+    background: var(--bg-core);
+    color: var(--text);
+}
+
+.compare__title {
+    font-size: 1.4375rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.compare__side--now .compare__title {
+    color: var(--accent);
+}
+
+.compare__steps {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+}
+
+.compare__steps li {
+    display: flex;
+    gap: 14px;
+    padding-block: 12px;
+    border-top: 1px solid var(--line);
+    font-size: 1.0625rem;
+    counter-increment: step;
+}
+
+.compare__side--now .compare__steps li {
+    border-color: rgb(240 180 80 / 0.2);
+}
+
+.compare__steps li::before {
+    content: counter(step);
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.7rem;
     color: var(--text-faint);
 }
 
-.case-facts dd {
-    margin: 0;
+.compare__note {
+    margin-top: auto;
+    font-size: 15px;
+    text-wrap: pretty;
+}
+
+.compare__side--now .compare__note {
     color: var(--text-soft);
 }
 
-.case-log {
-    margin-top: 56px;
+.result {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 28px;
+    margin-block: 40px clamp(56px, 7vw, 88px);
+}
+
+.result__num {
+    font-size: clamp(3.25rem, 7vw, 5.5rem);
+    font-weight: 600;
+    letter-spacing: -0.05em;
+    line-height: 1;
+    color: var(--accent);
+}
+
+.result__text {
+    flex: 1 1 280px;
+    max-width: 34ch;
+    font-size: 1.125rem;
+    line-height: 1.45;
+    color: var(--text-soft);
+}
+
+.result .btn {
+    margin-left: auto;
+}
+
+@media (width < 600px) {
+    .result .btn {
+        flex: 1 1 100%;
+        margin: 8px 0 0;
+    }
+}
+
+.subtitle {
+    margin-bottom: 20px;
+    font-size: 1.4375rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+/* ============================================================
+   Apps publicadas
+   ============================================================ */
+
+.apps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+    gap: 1px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    list-style: none;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--line);
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 28px 24px 14px;
+    background: var(--bg);
+}
+
+.app__type {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.app__name {
+    font-size: 1.75rem;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+}
+
+.app__desc {
+    color: var(--text-muted);
+    text-wrap: pretty;
+}
+
+.app__modules {
+    margin: auto 0 0;
+    padding: 10px 0 0;
+    list-style: none;
+}
+
+.app__modules li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 20px;
+    border-top: 1px solid var(--line);
+}
+
+.app__module {
+    flex: 1 1 130px;
+    padding-block: 11px;
+    font-weight: 500;
+}
+
+.app__stores {
+    display: flex;
+    gap: 20px;
+}
+
+.app__stores a {
+    padding-block: 12px;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+@media (width < 480px) {
+    .app__module {
+        flex-basis: 100%;
+        padding-bottom: 0;
+    }
 }
 
 /* ============================================================
@@ -1212,66 +1363,6 @@ html:has(.demo[open]) {
 }
 
 /* ============================================================
-   Apps publicadas
-   ============================================================ */
-
-.apps {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
-    gap: 1px;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    list-style: none;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: var(--line);
-}
-
-.app {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    padding: 24px;
-    background: var(--bg);
-}
-
-.app__type {
-    font-size: 12px;
-    color: var(--text-muted);
-}
-
-.app__name {
-    font-size: 1.1875rem;
-    font-weight: 600;
-    letter-spacing: -0.01em;
-}
-
-.app__desc {
-    font-size: 14px;
-    color: var(--text-muted);
-    text-wrap: pretty;
-}
-
-.app__stores {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 16px;
-    margin: auto 0 0;
-    padding: 0;
-    list-style: none;
-    font-size: 12px;
-}
-
-.app__stores a {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    min-height: 44px;
-    color: var(--text-soft);
-}
-
-/* ============================================================
    Stack
    ============================================================ */
 
@@ -1381,6 +1472,15 @@ html:has(.demo[open]) {
 
 .row__title {
     font-weight: 600;
+}
+
+/* El problema a la izquierda y cómo se resolvió a la derecha. */
+@media (width >= 880px) {
+    .rows--pairs .row__body {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        gap: 4px 40px;
+    }
 }
 
 .row__meta {

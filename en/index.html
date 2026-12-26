@@ -563,157 +563,209 @@
             <section id="production" class="section" aria-labelledby="production-title">
                 <div class="container">
                     <div class="section__head reveal">
-                        <div class="section__heading">
-                            <p class="section__kicker mono">01 / in production</p>
-                            <h2 id="production-title" class="section__title">
-                                A system real customers use
-                            </h2>
-                        </div>
+                        <p class="section__kicker mono">Real case</p>
+                        <h2 id="production-title" class="section__title">
+                            From printing and delivering photo by photo to selling on the phone
+                        </h2>
                         <p class="section__lead">
-                            I am the only developer: I gathered the requirements with the client, designed it, built it, took it to production, and today I run and maintain it.
+                            Erico photographs events in Tarija. I analyzed how he worked, built the system and keep it running today.
                         </p>
                     </div>
 
-                    <article class="featured reveal" aria-labelledby="project-erico">
-                        <div class="featured__body">
-                            <p class="card__area mono">
-                                Real client · Freelance · Aug 2026 — present
-                            </p>
-                            <h3 id="project-erico" class="featured__title">
-                                Erico Fotografías: event photo sales
-                            </h3>
-                            <p class="card__desc">
-                                Anyone who attended an event opens its gallery, picks watermarked photos, pays with the photographer's QR code and gets a WhatsApp link to download each photo without the watermark. No account and no app. The photographer creates the galleries and uploads the photos from a phone.
-                            </p>
-                            <p class="metric metric--lg">
-                                <span class="metric__num">900+</span>
-                                <span class="metric__label"
-                                    >photos sold in more than 200 paid orders since October 2026</span
-                                >
-                            </p>
-                            <dl class="case-facts mono">
-                                <div class="case-facts__item">
-                                    <dt>Online since</dt>
-                                    <dd>Oct 11, 2026, after 3 weeks of development</dd>
-                                </div>
-                                <div class="case-facts__item">
-                                    <dt>Events with sales</dt>
-                                    <dd>30+ in the first two months</dd>
-                                </div>
-                                <div class="case-facts__item">
-                                    <dt>Running cost</dt>
-                                    <dd>USD 6–12 a month</dd>
-                                </div>
-                                <div class="case-facts__item">
-                                    <dt>Changes shipped</dt>
-                                    <dd>100+ PRs · 16 decisions (ADRs)</dd>
-                                </div>
-                            </dl>
-                            <ul class="chips mono">
-                                <li>Next.js 16</li>
-                                <li>TypeScript</li>
-                                <li>Supabase · RLS</li>
-                                <li>Cloudflare R2 and Containers</li>
-                                <li>sharp</li>
-                                <li>Playwright</li>
-                            </ul>
-                            <ul class="card__links mono">
-                                <li>
-                                    <a
-                                        href="https://ericofotografias.com"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        >Visit the site <span aria-hidden="true">↗</span></a
-                                    >
-                                </li>
-                            </ul>
-                            <p class="card__demo">
-                                The code is the client's and stays private: I can walk you through it in an interview.
+                    <div class="compare reveal">
+                        <div class="compare__side">
+                            <h3 class="compare__title">Before</h3>
+                            <ol class="compare__steps">
+                                <li>He took the photos at the event</li>
+                                <li>He arranged everything with each customer on WhatsApp</li>
+                                <li>He printed the photos</li>
+                                <li>He went out to deliver them</li>
+                            </ol>
+                            <p class="compare__note">
+                                Customers only saw their photo once it was printed. They couldn't choose.
                             </p>
                         </div>
-                        <figure class="featured__media phones">
-                            <div class="phones__row">
-                                <div class="phone">
-                                    <img
-                                        src="../img/erico-galeria.webp"
-                                        width="780"
-                                        height="1688"
-                                        loading="lazy"
-                                        decoding="async"
-                                        alt="An event gallery on a phone: photos with their codes, two selected and the bar with the total in bolivianos"
-                                    />
-                                </div>
-                                <div class="phone">
-                                    <img
-                                        src="../img/erico-pago.webp"
-                                        width="780"
-                                        height="1688"
-                                        loading="lazy"
-                                        decoding="async"
-                                        alt="Payment screen: the QR code to pay, the total and the button to send the order over WhatsApp"
-                                    />
-                                </div>
-                            </div>
-                            <figcaption>
-                                The real system with demo data. Customer galleries have photos of people, many from schools, so they are not shown.
-                            </figcaption>
-                        </figure>
-                    </article>
+                        <div class="compare__side compare__side--now">
+                            <h3 class="compare__title">Now</h3>
+                            <ol class="compare__steps">
+                                <li>He uploads the photos from his phone</li>
+                                <li>Each customer chooses theirs and pays with a QR code</li>
+                                <li>Erico confirms the payment</li>
+                                <li>The customer gets a link and downloads the photos</li>
+                            </ol>
+                            <p class="compare__note">
+                                Customers see and choose before paying, with no account to create and nothing to install.
+                            </p>
+                        </div>
+                    </div>
 
-                    <div class="case-log reveal">
-                        <h3 class="rows__title mono">What happened in production</h3>
-                        <ul class="rows">
+                    <div class="result reveal">
+                        <p class="result__num">900+</p>
+                        <p class="result__text">
+                            photos sold in more than 200 orders, from more than 30 events, since October 2026
+                        </p>
+                        <a
+                            href="https://ericofotografias.com"
+                            class="btn btn--ghost btn--lg"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            >Visit Erico's site <span aria-hidden="true">↗</span></a
+                        >
+                    </div>
+
+                    <div class="reveal">
+                        <h3 class="subtitle">What I solved after the launch</h3>
+                        <ul class="rows rows--pairs">
                             <li class="row">
-                                <p class="row__label row__label--accent mono">Oct 11, 2026</p>
-                                <div class="row__body">
-                                    <p class="row__title">Online in three weeks</p>
-                                    <p class="row__desc">
-                                        The next day it already had 4 events and 488 real photos. Seeing them, the client found the watermark too subtle: it was made stronger, and the published photos were watermarked again without uploading them a second time.
-                                    </p>
-                                </div>
-                            </li>
-                            <li class="row">
-                                <p class="row__label mono">Nov 13, 2026</p>
+                                <p class="row__label mono">Nov 2026</p>
                                 <div class="row__body">
                                     <p class="row__title">
-                                        The host took the site down on the day of an event
+                                        The hosting provider cut off the site on the day of an event
                                     </p>
                                     <p class="row__desc">
-                                        Render suspended the service because it rejected Bolivian cards. I tried other providers, and by the 15th the site was running on Cloudflare with the same container.
+                                        It didn't accept Bolivian cards. I tried others, and two days later the site was running on one that does.
                                     </p>
                                 </div>
                             </li>
                             <li class="row">
                                 <p class="row__label mono">Nov 2026</p>
                                 <div class="row__body">
-                                    <p class="row__title">My own security review</p>
+                                    <p class="row__title">
+                                        School photos needed more care
+                                    </p>
                                     <p class="row__desc">
-                                        21 prioritized findings, with a staged plan to fix them. Since some galleries are from schools, search engines no longer index the photos, and private galleries by secret link were added, locked down in the database and not just in the pages.
+                                        I asked search engines not to show the photos and added private galleries, which only open for people who have the link.
                                     </p>
                                 </div>
                             </li>
                             <li class="row">
-                                <p class="row__label mono">Nov 29, 2026</p>
+                                <p class="row__label mono">Nov 2026</p>
                                 <div class="row__body">
-                                    <p class="row__title">
-                                        The client's feedback, resolved in two days
-                                    </p>
+                                    <p class="row__title">Paying took too many steps</p>
                                     <p class="row__desc">
-                                        More legible text, QR payment on a single screen, a mosaic view, pinch to zoom and photos kept in upload order, tested on real phones.
+                                        I brought it down to a single screen: customers save the QR code to their photos, pay from their bank app and send the order. I tested it on real phones.
                                     </p>
                                 </div>
                             </li>
                             <li class="row">
                                 <p class="row__label mono">Dec 2026</p>
                                 <div class="row__body">
-                                    <p class="row__title">CI time, cut in half</p>
+                                    <p class="row__title">
+                                        People asked for the whole gallery and he sent it by hand
+                                    </p>
                                     <p class="row__desc">
-                                        It used 1,835 of the 2,000 free minutes a month. Seven tweaks, measured one at a time, took it from ~24 to ~11 minutes per change.
+                                        Now customers buy it complete with one tap, at the price Erico sets for that event.
                                     </p>
                                 </div>
                             </li>
                         </ul>
                     </div>
+                </div>
+            </section>
+
+            <section id="apps" class="section" aria-labelledby="apps-title">
+                <div class="container">
+                    <div class="section__head reveal">
+                        <p class="section__kicker mono">More work</p>
+                        <h2 id="apps-title" class="section__title">
+                            Four apps published for two companies
+                        </h2>
+                        <p class="section__lead">
+                            I was hired to build and publish them; each company handled its own commercial launch.
+                        </p>
+                    </div>
+                    <ul class="apps reveal">
+                        <li class="app">
+                            <p class="app__type mono">Orders and delivery · Santa Cruz</p>
+                            <h3 class="app__name">GoPlus</h3>
+                            <p class="app__desc">
+                                One app for the people who order, another for the couriers and a web panel for the company, connected in real time.
+                            </p>
+                            <ul class="app__modules">
+                                <li>
+                                    <span class="app__module">GoPlus</span
+                                    ><span class="app__stores">
+                                        <a
+                                            href="https://play.google.com/store/apps/details?id=com.goplus.customerapp"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >Google Play<span class="sr-only"
+                                                >, customer app</span
+                                            >
+                                            <span aria-hidden="true">↗</span></a
+                                        >
+                                        <a
+                                            href="https://apps.apple.com/bo/app/id6787314464"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >App Store<span class="sr-only">, customer app</span>
+                                            <span aria-hidden="true">↗</span></a
+                                        ></span
+                                    >
+                                </li>
+                                <li>
+                                    <span class="app__module">GoPlus Driver</span
+                                    ><span class="app__stores">
+                                        <a
+                                            href="https://play.google.com/store/apps/details?id=com.goplus.driverapp"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >Google Play<span class="sr-only"
+                                                >, courier app</span
+                                            >
+                                            <span aria-hidden="true">↗</span></a
+                                        >
+                                        <a
+                                            href="https://apps.apple.com/bo/app/id6787321937"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >App Store<span class="sr-only"
+                                                >, courier app</span
+                                            >
+                                            <span aria-hidden="true">↗</span></a
+                                        ></span
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="app">
+                            <p class="app__type mono">Passenger transport</p>
+                            <h3 class="app__name">Llévame</h3>
+                            <p class="app__desc">
+                                The passenger app and the driver app. I also tested the whole platform: that it worked well and was fast, secure and easy to use.
+                            </p>
+                            <ul class="app__modules">
+                                <li>
+                                    <span class="app__module">Llévame App</span
+                                    ><span class="app__stores">
+                                        <a
+                                            href="https://apps.apple.com/bo/app/id6450678669"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >App Store<span class="sr-only"
+                                                >, passenger app</span
+                                            >
+                                            <span aria-hidden="true">↗</span></a
+                                        ></span
+                                    >
+                                </li>
+                                <li>
+                                    <span class="app__module">Llévame Driver</span
+                                    ><span class="app__stores">
+                                        <a
+                                            href="https://apps.apple.com/bo/app/id6469526845"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >App Store<span class="sr-only"
+                                                >, driver app</span
+                                            >
+                                            <span aria-hidden="true">↗</span></a
+                                        ></span
+                                    >
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
                 </div>
             </section>
 
@@ -1074,106 +1126,6 @@
                             </ul>
                         </article>
                     </div>
-                </div>
-            </section>
-
-            <section id="apps" class="section" aria-labelledby="apps-title">
-                <div class="container">
-                    <div class="section__head reveal">
-                        <div class="section__heading">
-                            <p class="section__kicker mono">04 / in app stores</p>
-                            <h2 id="apps-title" class="section__title">Published apps</h2>
-                        </div>
-                        <p class="section__lead">
-                            Apps I built and published under my own developer account on Google Play Console and the Apple Developer Program. I was hired for development and release; each company managed its own commercial launch.
-                        </p>
-                    </div>
-                    <ul class="apps reveal">
-                        <li class="app">
-                            <p class="app__type mono">Delivery and services · Customer</p>
-                            <h3 class="app__name">GoPlus</h3>
-                            <p class="app__desc">
-                                Delivery and services app for end users. Built with Flutter for Android and iOS, with a real-time backend on Firebase.
-                            </p>
-                            <ul class="app__stores mono">
-                                <li>
-                                    <a
-                                        href="https://play.google.com/store/apps/details?id=com.goplus.customerapp"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        >Google Play <span aria-hidden="true">↗</span></a
-                                    >
-                                </li>
-                                <li>
-                                    <a
-                                        href="https://apps.apple.com/bo/app/id6787314464"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        >App Store <span aria-hidden="true">↗</span></a
-                                    >
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="app">
-                            <p class="app__type mono">Delivery and services · Courier</p>
-                            <h3 class="app__name">GoPlus Driver</h3>
-                            <p class="app__desc">
-                                Courier module: order management, delivery status and earnings, with real-time push notifications.
-                            </p>
-                            <ul class="app__stores mono">
-                                <li>
-                                    <a
-                                        href="https://play.google.com/store/apps/details?id=com.goplus.driverapp"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        >Google Play <span aria-hidden="true">↗</span></a
-                                    >
-                                </li>
-                                <li>
-                                    <a
-                                        href="https://apps.apple.com/bo/app/id6787321937"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        >App Store <span aria-hidden="true">↗</span></a
-                                    >
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="app">
-                            <p class="app__type mono">Ride-hailing · Passenger</p>
-                            <h3 class="app__name">Llévame App</h3>
-                            <p class="app__desc">
-                                Ride-hailing app for passengers. I built the module and released it on the App Store.
-                            </p>
-                            <ul class="app__stores mono">
-                                <li>
-                                    <a
-                                        href="https://apps.apple.com/bo/app/id6450678669"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        >App Store <span aria-hidden="true">↗</span></a
-                                    >
-                                </li>
-                            </ul>
-                        </li>
-                        <li class="app">
-                            <p class="app__type mono">Ride-hailing · Driver</p>
-                            <h3 class="app__name">Llévame Driver</h3>
-                            <p class="app__desc">
-                                Driver module of the platform. I also did the QA for the platform: functional, usability, performance and security testing.
-                            </p>
-                            <ul class="app__stores mono">
-                                <li>
-                                    <a
-                                        href="https://apps.apple.com/bo/app/id6469526845"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        >App Store <span aria-hidden="true">↗</span></a
-                                    >
-                                </li>
-                            </ul>
-                        </li>
-                    </ul>
                 </div>
             </section>
 
