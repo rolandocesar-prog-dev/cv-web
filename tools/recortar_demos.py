@@ -4,9 +4,11 @@
 
 El argumento es la carpeta que contiene los repositorios de los proyectos. Los GIF originales
 traen rótulos para técnicos y en celular quedan ilegibles: aquí se recortan los rótulos y se arma
-una versión para celular con el detalle que importa en cada paso. Ningún cuadro se redibuja.
+una versión para celular con el detalle que importa en cada paso. Ningún cuadro se redibuja. Los
+del asistente ya vienen listos en los dos tamaños y se copian tal cual.
 """
 
+import shutil
 import sys
 from pathlib import Path
 
@@ -87,6 +89,18 @@ def reservas(raiz: Path) -> None:
     guardar("demo-reservas.gif", cuadros[1:])
 
 
+def asistente(raiz: Path) -> None:
+    # Una ferretería ficticia, grabada a tamaño de escritorio y de celular y sin rótulos.
+    origen = raiz / "docs-rag-assistant/docs"
+    for desde, hacia in (
+        ("demo-negocio.gif", "demo-rag.gif"),
+        ("demo-negocio-celular.gif", "demo-rag-celular.gif"),
+    ):
+        destino = SALIDA / hacia
+        shutil.copyfile(origen / desde, destino)
+        print(f"{hacia}: copia de {desde}, {destino.stat().st_size // 1024} KB")
+
+
 if __name__ == "__main__":
     if len(sys.argv) != 2:
         sys.exit("Uso: python tools/recortar_demos.py <carpeta con los repositorios>")
@@ -94,3 +108,4 @@ if __name__ == "__main__":
     inventario(carpeta)
     facturas(carpeta)
     reservas(carpeta)
+    asistente(carpeta)

@@ -180,8 +180,11 @@ footer.footer
 ```
 
 Demostraciones: `tools/recortar_demos.py` prepara los GIF desde los otros repositorios. Los de
-inventario y facturas tienen una versión para celular (`source` de `picture`, por debajo de 700 px)
-con el detalle que importa en cada paso, porque la de escritorio no se lee en una pantalla angosta.
+inventario, facturas y asistente tienen una versión para celular (`source` de `picture`, por debajo
+de 700 px), porque la de escritorio no se lee en una pantalla angosta. La del asistente ya no
+pregunta por Kubernetes: es una ferretería ficticia, grabada en su repositorio en los dos tamaños, y
+se copia sin recortar. En celular la imagen ocupa todo el ancho del diálogo, con un alto máximo de
+`100dvh − 168px`: se ve entera, se lee y la explicación asoma debajo.
 
 Cabecera: navegación desde 1000 px; por debajo, el idioma pasa al menú. Por debajo de 380 px se
 oculta la marca «rv» y el botón se angosta, para que entren el nombre, el botón y el menú también en

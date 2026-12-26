@@ -536,24 +536,34 @@
                         </form>
                     </div>
                     <div class="demo__body">
-                        <img
-                            class="demo__media"
-                            src="../img/demo-rag.gif"
-                            width="960"
-                            height="720"
-                            loading="lazy"
-                            alt="Documentation assistant: it answers a question showing its sources and, for one that is not in the documents, says it found no information"
-                        />
+                        <picture>
+                            <source
+                                media="(width < 700px)"
+                                srcset="../img/demo-rag-celular.gif"
+                                width="390"
+                                height="780"
+                            />
+                            <img
+                                class="demo__media"
+                                src="../img/demo-rag.gif"
+                                width="960"
+                                height="720"
+                                loading="lazy"
+                                alt="Hardware store assistant: asked whether they deliver on Saturdays and what it costs, it answers with the hours, the price and the document they came from; asked something that is not in the documents, it says it found no information"
+                            />
+                        </picture>
                         <div class="demo__text">
                             <ul class="demo__points">
                                 <li>
                                     People ask it something and it answers with what your documents say: prices, opening hours or terms.
                                 </li>
-                                <li>It shows where each answer came from.</li>
+                                <li>
+                                    It shows where each answer came from, so you can check it.
+                                </li>
                                 <li>If it can't find the answer in your documents, it says so.</li>
                             </ul>
                             <p class="demo__note">
-                                In this demo it answers from a public technical manual. In your business it would use your documents.
+                                The hardware store in the demo is fictional. In your business it would answer from your documents.
                             </p>
                         </div>
                     </div>
@@ -1055,7 +1065,7 @@
                             </p>
                         </li>
                         <li class="row">
-                            <p class="row__label mono">180+ tests</p>
+                            <p class="row__label mono">343 tests</p>
                             <div class="row__body">
                                 <p class="row__title">RAG assistant for documentation</p>
                                 <p class="row__desc">

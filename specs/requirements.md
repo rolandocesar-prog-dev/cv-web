@@ -281,6 +281,9 @@ cifras), RF-05 y RF-06 (ecosistema y proyectos), RF-07, RF-10, RF-13, RF-15 y RF
 - RF-25.3 CUANDO el visitante abra una demostración, DEBE verla en la misma página con una
   explicación sin jerga. SI no hay JavaScript, el enlace DEBE abrir la imagen.
 - RF-25.4 Al final, la sección DEBE invitar a escribir a quien no encuentre su problema.
+- RF-25.5 Cada demostración DEBE mostrar una situación que el dueño de un negocio reconozca, con datos
+  ficticios, y DEBE leerse en un celular sin ampliar la imagen. La explicación DEBE decir que el
+  negocio es ficticio.
 
 #### RF-26 Caso real (modifica RF-13)
 

@@ -71,9 +71,9 @@ CI comprueba con `npm run check:en` que `en/index.html` esté al día.
 Cuatro de los problemas de «Qué resuelvo» abren una demostración en un `<dialog>` de la misma página
 (`js/modules/demos.js`). Sin JavaScript, el enlace abre la imagen.
 
-`demo-rag.gif` es una copia de la demo de su repositorio. Las demás salen de los repositorios de
-inventario, facturas y reservas, sin los rótulos para técnicos y con una versión recortada para
-celular. Para volver a generarlas, con esos repositorios en la carpeta de al lado:
+Las del asistente (`demo-rag*.gif`) son copias de `docs/demo-negocio*.gif` de su repositorio: una
+ferretería ficticia. Las demás salen de los repositorios de inventario, facturas y reservas, sin los
+rótulos para técnicos y con una versión recortada para celular. Para volver a generarlas, con esos repositorios en la carpeta de al lado:
 
 ```bash
 tools/.venv/Scripts/python tools/recortar_demos.py ..

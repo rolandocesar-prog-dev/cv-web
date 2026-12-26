@@ -551,26 +551,37 @@
                         </form>
                     </div>
                     <div class="demo__body">
-                        <img
-                            class="demo__media"
-                            src="img/demo-rag.gif"
-                            width="960"
-                            height="720"
-                            loading="lazy"
-                            alt="Asistente de documentación: responde una pregunta mostrando sus fuentes y, ante otra que no está en los documentos, dice que no encontró información"
-                        />
+                        <picture>
+                            <source
+                                media="(width < 700px)"
+                                srcset="img/demo-rag-celular.gif"
+                                width="390"
+                                height="780"
+                            />
+                            <img
+                                class="demo__media"
+                                src="img/demo-rag.gif"
+                                width="960"
+                                height="720"
+                                loading="lazy"
+                                alt="Asistente de una ferretería: le preguntan si entregan los sábados y cuánto cuesta, y responde con el horario, el precio y el documento de donde los sacó; a otra pregunta que no está en los documentos, avisa que no encontró información"
+                            />
+                        </picture>
                         <div class="demo__text">
                             <ul class="demo__points">
                                 <li>
                                     Le preguntan algo y responde con lo que dicen tus documentos:
                                     precios, horarios o condiciones.
                                 </li>
-                                <li>Muestra de dónde sacó cada respuesta.</li>
+                                <li>
+                                    Muestra de dónde sacó cada respuesta, para que puedas
+                                    comprobarla.
+                                </li>
                                 <li>Si no encuentra la respuesta en tus documentos, lo dice.</li>
                             </ul>
                             <p class="demo__note">
-                                En esta demostración responde con un manual técnico público. En tu
-                                negocio usaría tus documentos.
+                                La ferretería de la demostración es ficticia. En tu negocio
+                                respondería con tus documentos.
                             </p>
                         </div>
                     </div>
@@ -1107,7 +1118,7 @@
                             </p>
                         </li>
                         <li class="row">
-                            <p class="row__label mono">180+ pruebas</p>
+                            <p class="row__label mono">343 pruebas</p>
                             <div class="row__body">
                                 <p class="row__title">Asistente RAG sobre documentación</p>
                                 <p class="row__desc">

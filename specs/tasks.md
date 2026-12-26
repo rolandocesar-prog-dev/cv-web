@@ -60,6 +60,8 @@ revise la página. Cada tarea deja `en/index.html` al día (RF-29.1).
 - [x] 23. Verificación en escritorio y celular, en español e inglés, y README.
 - [ ] 24. Publicar con el permiso de Rolando y de Erico; ese día, `lastmod` del sitemap. Rolando
       aprobó los textos el 2026-12-25; falta la confirmación de Erico (RF-26.3).
+- [x] 25. Demostración del asistente con una ferretería ficticia, también en celular (RF-25.5), y su
+      número de pruebas al día.
 
 ## Fuera de este cambio
 
