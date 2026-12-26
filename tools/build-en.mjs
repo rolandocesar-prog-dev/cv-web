@@ -19,6 +19,7 @@ const used = new Set();
 const KEEP = [
   'Vásquez',
   'Rolando César Vásquez Tavera',
+  'Erico Fotografías',
   'Llévame',
   'Llévame App',
   'Llévame Driver',

@@ -658,6 +658,10 @@ strong {
     margin-bottom: 40px;
 }
 
+.section__head .actions {
+    margin-top: 12px;
+}
+
 .section__kicker {
     font-size: 13px;
     color: var(--accent);
@@ -1162,296 +1166,6 @@ html:has(.demo[open]) {
 }
 
 /* ============================================================
-   Ecosistema de inventario
-   ============================================================ */
-
-.eco {
-    padding: clamp(24px, 4vw, 48px);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    background: var(--bg-raised);
-}
-
-.eco__list {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.eco__item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    max-width: 300px;
-}
-
-.eco__node {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    width: 100%;
-    padding: 18px;
-    border: 1px solid var(--line-strong);
-    border-radius: 10px;
-    background: var(--bg);
-}
-
-.eco__node--core {
-    padding: 22px;
-    border-color: var(--accent);
-    background: var(--bg-core);
-}
-
-.eco__kicker {
-    font-size: 12px;
-    color: var(--text-muted);
-}
-
-.eco__node--core .eco__kicker {
-    color: var(--accent);
-}
-
-.eco__name {
-    font-weight: 600;
-}
-
-.eco__node--core .eco__name {
-    font-size: 1.25rem;
-}
-
-.eco__meta {
-    font-size: 14px;
-    color: var(--text-muted);
-}
-
-/* Conector: línea decorativa (pseudo-elementos) con su etiqueta en texto. */
-.eco__link {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-    padding-block: 8px;
-    font-size: 11px;
-    text-align: center;
-    color: var(--text-faint);
-}
-
-.eco__link::before,
-.eco__link::after {
-    content: '';
-    width: 1px;
-    height: 16px;
-    background: var(--line-strong);
-}
-
-@media (width >= 760px) {
-    .eco__list {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 300px) minmax(0, 1fr);
-        align-items: center;
-    }
-
-    .eco__item {
-        max-width: none;
-    }
-
-    .eco__item--left,
-    .eco__item--right {
-        flex-direction: row;
-    }
-
-    .eco__item--below {
-        grid-column: 2;
-    }
-
-    .eco__item--left .eco__node,
-    .eco__item--right .eco__node {
-        flex: 0 1 240px;
-    }
-
-    .eco__item--left .eco__link,
-    .eco__item--right .eco__link {
-        flex: 1 0 auto;
-        flex-direction: row;
-        padding: 0 8px;
-        white-space: nowrap;
-    }
-
-    .eco__item--left .eco__link::before,
-    .eco__item--left .eco__link::after,
-    .eco__item--right .eco__link::before,
-    .eco__item--right .eco__link::after {
-        flex: 1;
-        width: auto;
-        min-width: 8px;
-        height: 1px;
-    }
-}
-
-/* ============================================================
-   Proyectos
-   ============================================================ */
-
-.featured {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1px;
-    margin-bottom: 16px;
-    overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    background: var(--line);
-}
-
-.featured__body {
-    display: flex;
-    flex: 1 1 420px;
-    flex-direction: column;
-    gap: 18px;
-    min-width: 0;
-    padding: clamp(24px, 4vw, 44px);
-    background: var(--bg-raised);
-}
-
-.featured__title {
-    font-size: clamp(1.625rem, 2.6vw, 1.875rem);
-    font-weight: 600;
-    letter-spacing: -0.03em;
-    line-height: 1.1;
-}
-
-.featured__media {
-    display: flex;
-    flex: 1 1 380px;
-    align-items: center;
-    justify-content: center;
-    min-width: 0;
-    margin: 0;
-    padding: clamp(16px, 3vw, 32px);
-    background: var(--bg);
-}
-
-.featured__media img {
-    width: 100%;
-    border: 1px solid var(--line-strong);
-    border-radius: 10px;
-}
-
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
-    gap: 16px;
-}
-
-.card {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    padding: 24px;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: var(--bg-card);
-}
-
-.card__area {
-    font-size: 12px;
-    color: var(--text-muted);
-}
-
-.card__title {
-    font-size: 1.3125rem;
-    font-weight: 600;
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-}
-
-.card__desc {
-    font-size: 15px;
-    color: var(--text-muted);
-    text-wrap: pretty;
-}
-
-.featured .card__desc {
-    max-width: 52ch;
-    font-size: 1rem;
-}
-
-.card__demo {
-    font-size: 14px;
-    color: var(--text-muted);
-}
-
-.card__stack {
-    font-size: 12px;
-    color: var(--text-soft);
-}
-
-.card__links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 20px;
-    margin: auto 0 0;
-    padding: 0;
-    list-style: none;
-    font-size: 13px;
-}
-
-.card__links a {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    min-height: 44px;
-}
-
-.metric {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 4px 10px;
-}
-
-.metric__num {
-    font-size: 2rem;
-    font-weight: 600;
-    letter-spacing: -0.04em;
-    line-height: 1;
-    white-space: nowrap;
-    color: var(--accent);
-}
-
-.metric--lg .metric__num {
-    font-size: 3.5rem;
-    letter-spacing: -0.05em;
-}
-
-.metric__label {
-    max-width: 30ch;
-    font-size: 13px;
-    color: var(--text-muted);
-}
-
-.chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    font-size: 12px;
-    color: var(--text-soft);
-}
-
-.chips li {
-    padding: 4px 8px;
-    border: 1px solid var(--line-strong);
-    border-radius: 6px;
-}
-
-/* ============================================================
    Stack
    ============================================================ */
 
@@ -1585,6 +1299,46 @@ html:has(.demo[open]) {
 .row__stack {
     font-size: 12px;
     color: var(--text-soft);
+}
+
+.row__demo {
+    font-size: 14px;
+    color: var(--text-muted);
+}
+
+/* Lista técnica: los enlaces a la derecha en escritorio y al pie de la fila en celular. */
+.rows--projects .row__label {
+    flex-basis: 130px;
+}
+
+.rows--projects .row__desc {
+    max-width: 72ch;
+}
+
+.row__links {
+    display: flex;
+    flex: 0 0 130px;
+    flex-direction: column;
+    font-size: 15px;
+}
+
+.row__links a {
+    padding-block: 10px;
+    white-space: nowrap;
+}
+
+@media (width >= 760px) {
+    .row__links {
+        margin-block: -10px;
+    }
+}
+
+@media (width < 760px) {
+    .row__links {
+        flex: 1 1 100%;
+        flex-direction: row;
+        gap: 24px;
+    }
 }
 
 /* ============================================================
