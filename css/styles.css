@@ -194,6 +194,7 @@ strong {
     background: transparent;
     font: inherit;
     font-weight: 500;
+    line-height: 1.3;
     text-decoration: none;
     cursor: pointer;
     transition:
@@ -363,8 +364,20 @@ strong {
     background: var(--text);
 }
 
-/* Por debajo de 370px solo cabe el nombre, sin la marca «rv». */
-@media (width < 370px) {
+/* Por debajo de 380px solo cabe el nombre, sin la marca «rv», y el botón se angosta. */
+@media (width < 380px) {
+    .header__inner {
+        column-gap: 8px;
+    }
+
+    .header__actions {
+        gap: 4px;
+    }
+
+    .header .btn {
+        padding-inline: 10px;
+    }
+
     .logo__mark {
         display: none;
     }
@@ -508,6 +521,7 @@ strong {
     gap: 10px;
     font-size: 13px;
     color: var(--text-muted);
+    text-wrap: balance;
 }
 
 .status-dot {
@@ -550,9 +564,12 @@ strong {
     margin-top: 4px;
 }
 
+/* En celular, el botón principal entra en una línea desde 360px. */
 @media (width < 600px) {
     .hero__cta .btn {
         flex: 1 1 100%;
+        padding-inline: 10px;
+        font-size: 15px;
     }
 }
 
