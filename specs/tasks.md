@@ -45,6 +45,21 @@ las pantallas (RF-13.7).
       si se publica otro día, poner esa fecha en el `lastmod` del sitemap.
 - [x] 15. Imagen de previsualización con el caso en producción y `?v=4` (RF-20).
 
+## Hito D — El portafolio le habla al negocio (2026-12-25)
+
+Rama `feat/enfoque-negocio`. No se publica hasta que Erico confirme el relato de RF-26.3 y Rolando
+revise la página. Cada tarea deja `en/index.html` al día (RF-29.1).
+
+- [x] 16. Specs del cambio de enfoque (RF-21 a RF-29).
+- [ ] 17. Cabecera, portada, cifras y metadatos (RF-21.3, RF-22, RF-23, RF-24, RF-29.2).
+- [ ] 18. Problemas con sus demostraciones (RF-25).
+- [ ] 19. Caso de Erico, antes y ahora, y apps (RF-26).
+- [ ] 20. Cómo trabajo y contacto (RF-27, RF-22.3).
+- [ ] 21. Parte técnica en lista compacta y orden final (RF-21.2, RF-28).
+- [ ] 22. Imagen de previsualización con la promesa y `?v=5` (RF-29.3).
+- [ ] 23. Verificación en escritorio y celular, en español e inglés, y README.
+- [ ] 24. Publicar con el permiso de Rolando y de Erico; ese día, `lastmod` del sitemap.
+
 ## Fuera de este cambio
 
 - Regenerar `img/icons.svg` sin los símbolos que ya no se usan (`build-sprite.ps1`, en Windows).

@@ -145,3 +145,45 @@ tres filas (en línea desde, eventos con ventas, costo al mes). El acento queda 
 la portada; las cifras de abajo siguen siendo 4 apps, 7 proyectos con CI y 1.000+ pruebas. Se
 exporta desde el SVG insertado en una página con Geist y Geist Mono de Google Fonts, capturada con
 Playwright a 1200×630 cuando `document.fonts` confirma las dos fuentes.
+
+## 10. El portafolio le habla al negocio (cambio 2026-12-25)
+
+| Tema                | Decisión                                                                                                                       | Motivo                                                                                                                                       |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| Dos públicos        | Una sola página: primero el negocio; la parte técnica va después del contacto, con su propio encabezado                        | Quien tiene un negocio termina en el contacto y no recorre lo técnico; el reclutador llega con «CV y código».                                |
+| Titular             | «Dime qué te quita tiempo en tu negocio. Yo construyo el sistema que lo resuelve.»                                             | Nombra el problema del visitante y lleva directo a la acción principal.                                                                      |
+| Acción principal    | Enlace `wa.me` con el mensaje ya empezado; en la cabecera fija, un botón corto                                                 | Es el canal que usan los negocios de Tarija. Al estar en la cabecera, el contacto queda siempre a mano sin un botón flotante sobre el texto. |
+| Panel de la portada | Las dos pantallas del sistema de Erico en lugar de la tabla de repositorios                                                    | Un producto que se entiende de un vistazo; las pruebas y la CI pasan a la lista técnica.                                                     |
+| Demostraciones      | GIF propio en `img/`, dentro de un `dialog` por problema; el enlace apunta a la imagen y `js/modules/demos.js` abre el diálogo | El visitante no sale a GitHub. Sin JavaScript, el enlace sigue sirviendo. El texto vive en el HTML, así que `build-en` lo traduce.           |
+| Rótulos de los GIF  | Se recortan los que traen los de inventario y facturas; la explicación va en el diálogo                                        | Estaban escritos para técnicos («una sola consulta, queda en la dirección») y solo en español.                                               |
+| Caso real           | Dos listas ordenadas, «Antes» y «Ahora», lado a lado                                                                           | La comparación se entiende sin leer un párrafo.                                                                                              |
+| Proyectos           | Lista compacta de 8 filas; se quitan el diagrama del ecosistema, la tarjeta destacada del RAG y la cuadrícula                  | Ocupaban más de 5 pantallas en celular y repetían lo que ya muestran los problemas. El detalle está en el README de cada repositorio.        |
+| `id` de secciones   | Nuevos: `problems` y `process`. Se conservan los demás; `ecosystem` desaparece y su enlace abre el inicio de la página         | No romper enlaces ya compartidos.                                                                                                            |
+
+Estructura nueva:
+
+```
+header.header        nombre · nav · English · botón de WhatsApp · Menú
+main#main
+  section#hero       h1 con la promesa · antes y ahora de un cliente · WhatsApp + «Ver qué resuelvo»
+                     + figure con dos pantallas
+  section.figures    ul de 4 cifras
+  section#problems   ul de 6 problemas · un dialog por demostración · invitación a escribir
+  section#production «Antes» / «Ahora» · resultado · «Lo que resolví después de publicarlo»
+  section#apps       GoPlus y Llévame
+  section#process    ol de 5 pasos
+  section#contact    WhatsApp · teléfono · correo
+  section#projects   «Para equipos técnicos y reclutadores»: CV, correo, GitHub, LinkedIn · ul de 8 filas
+  section#skills     sin cambios
+  section#education  sin cambios de estructura
+footer.footer
+```
+
+CSS: desaparecen los bloques del panel de repositorios, los datos del caso, el ecosistema, las
+tarjetas de proyecto y los estilos de portada sin uso; se agregan «Problemas», «Demostraciones»,
+«Cómo trabajo» y «Lista técnica». La cabecera cambia de menú a navegación en el ancho en que caben
+el nombre, los cinco enlaces, el idioma y el botón, medido con Playwright.
+
+Verificación: la de §8, más el botón de WhatsApp visible en la cabecera a 320, 360 y 390 px, los
+diálogos con teclado (abrir, Escape, foco de vuelta en el enlace) y los enlaces a las
+demostraciones sin JavaScript.

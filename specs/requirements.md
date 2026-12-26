@@ -7,8 +7,8 @@ dos propuestas en un lienzo de diseño y Rolando eligió la **Propuesta A — Do
 oscuro, una sola tipografía sans con su mono, un solo acento ámbar y los proyectos presentados con
 evidencia (pruebas, CI, cifras medidas) antes que con adjetivos.
 
-Público: reclutadores y equipos técnicos que revisan el sitio en escritorio y en celular, en
-español o en inglés.
+Público (ampliado el 2026-12-25, ver RF-21): reclutadores y equipos técnicos que revisan el sitio
+en escritorio y en celular, en español o en inglés.
 
 ## Alcance
 
@@ -211,3 +211,107 @@ ya no entra), RF-03, RF-04, RF-05, RF-07 y RF-09, y amplía el alcance a los PDF
 ### Fuera de este cambio
 
 - La página del caso completo y el GIF del recorrido (siguiente iteración).
+
+---
+
+## Cambio 2026-12-25 — El portafolio le habla al negocio
+
+### Contexto
+
+La página estaba escrita para reclutadores y equipos técnicos: en su texto no aparecían «problema»,
+«solución» ni «negocio», no había ningún enlace a WhatsApp y, en el celular, el contacto quedaba 17
+pantallas más abajo. Rolando quiere atraer primero a **negocios de Tarija y Bolivia**: quien entra
+tiene que entender qué puede hacer por su negocio, a partir de los problemas que ya resolvió. Lo
+técnico sigue en la página, al final, y los PDF no cambian: los lee quien contrata personal.
+
+Datos confirmados por Rolando el 2026-12-25:
+
+- Antes del sistema, Erico sacaba las fotos, coordinaba por WhatsApp, imprimía e iba a entregarlas;
+  el cliente recién veía la foto impresa, sin poder elegir antes.
+- De Radio Móvil Andaluz se muestra el desarrollo del sistema.
+- Cobra por etapas, según cada entrega; no trabaja con precio cerrado. Después de publicar hay un
+  tiempo de garantía, y mantenimiento opcional que se cobra aparte.
+- Su servicio incluye el análisis y el asesoramiento completo al negocio, no solo el desarrollo.
+
+Este cambio modifica el público de la página, RF-02 (navegación), RF-03 y RF-14 (portada y
+cifras), RF-05 y RF-06 (ecosistema y proyectos), RF-07, RF-10, RF-13, RF-15 y RF-20.
+
+### Requisitos funcionales
+
+#### RF-21 Público y orden
+
+- RF-21.1 La página DEBE dirigirse primero a dueños de negocios y empresas de Tarija y Bolivia. El
+  texto anterior a la parte técnica DEBE hablar del problema del visitante, sin siglas técnicas ni
+  nombres de tecnologías.
+- RF-21.2 El orden DEBE ser: portada, cifras, problemas, caso real, apps, cómo trabajo, contacto y,
+  después, la parte técnica (proyectos, stack y trayectoria).
+- RF-21.3 Las secciones NO se numeran. La navegación y el menú DEBEN mostrar «Qué resuelvo»,
+  «Casos», «Cómo trabajo», «Contacto» y «CV y código».
+
+#### RF-22 Contacto por WhatsApp
+
+- RF-22.1 La cabecera, la portada, el cierre de los problemas y el contacto DEBEN tener un enlace a
+  WhatsApp con el mensaje ya empezado.
+- RF-22.2 MIENTRAS el visitante recorra la página, el enlace de la cabecera DEBE seguir a la vista,
+  en escritorio y en celular.
+- RF-22.3 La sección de contacto DEBE preguntar por el problema del visitante y ofrecer WhatsApp
+  (acción principal), teléfono y correo.
+
+#### RF-23 Portada (modifica RF-03 y RF-14)
+
+- RF-23.1 El `h1` DEBE ser una promesa dirigida al visitante. El nombre queda en la cabecera, en el
+  título de la página y en el pie.
+- RF-23.2 La portada DEBE contar el antes y el ahora de un cliente real, con la cifra redondeada de
+  RF-13.2, y mostrar las pantallas de ese sistema con datos de demostración (RF-13.4).
+
+#### RF-24 Cifras (modifica RF-04 y RF-14.4)
+
+- RF-24.1 La fila de cifras DEBE mostrar cuatro que le importen a un negocio: 900+ fotos vendidas,
+  3 semanas de desarrollo, USD 6–12 al mes en servidores y 4 apps publicadas.
+- RF-24.2 El costo mensual DEBE rotularse como costo de los servidores, para que no se confunda con
+  el precio del trabajo de Rolando.
+
+#### RF-25 Problemas
+
+- RF-25.1 La sección `#problems` DEBE mostrar seis problemas. Cada uno: el problema con las palabras
+  de un cliente, la solución en una o dos frases y dónde verla.
+- RF-25.2 Cada problema DEBE decir si la solución es de un cliente real o una demostración. Un
+  proyecto propio NO DEBE presentarse como trabajo para un cliente.
+- RF-25.3 CUANDO el visitante abra una demostración, DEBE verla en la misma página con una
+  explicación sin jerga. SI no hay JavaScript, el enlace DEBE abrir la imagen.
+- RF-25.4 Al final, la sección DEBE invitar a escribir a quien no encuentre su problema.
+
+#### RF-26 Caso real (modifica RF-13)
+
+- RF-26.1 `#production` DEBE comparar cómo trabajaba Erico antes y cómo trabaja ahora, solo con lo
+  que confirmó Rolando, y mostrar el resultado con las cifras redondeadas de RF-13.2.
+- RF-26.2 La bitácora DEBE pasar a ser «Lo que resolví después de publicarlo»: cada entrada, un
+  problema y su solución, comprobables en el repositorio del cliente. Lo que solo interesa a un
+  equipo técnico pasa a la parte técnica.
+- RF-26.3 Este cambio NO DEBE publicarse hasta que Erico confirme el relato de cómo trabajaba antes
+  y la mención de la compra de galerías completas.
+
+#### RF-27 Cómo trabajo
+
+- RF-27.1 `#process` DEBE explicar el servicio en cinco pasos: análisis del negocio, plan por
+  etapas, construcción con pruebas del cliente, publicación con garantía y acompañamiento.
+- RF-27.2 DEBE decir que se cobra por etapas según cada entrega y que el mantenimiento se cobra
+  aparte. MIENTRAS Rolando no los defina, NO DEBE mostrar precios ni la duración de la garantía.
+
+#### RF-28 Parte técnica (modifica RF-05, RF-06 y RF-10)
+
+- RF-28.1 Después del contacto, `#projects` DEBE presentarse a equipos técnicos y reclutadores, con
+  el CV en PDF, el correo con el asunto prellenado, GitHub y LinkedIn.
+- RF-28.2 El caso de Erico (código privado) y los 7 proyectos abiertos DEBEN mostrarse en una lista
+  compacta: qué demuestra cada uno, su número de pruebas, su stack y sus enlaces.
+- RF-28.3 La API DEBE conservar su cuenta de demostración pública.
+- RF-28.4 La entrada de Radio Móvil Andaluz DEBE describir solo el desarrollo del
+  sistema.
+
+#### RF-29 Inglés, buscadores y redes
+
+- RF-29.1 Todo texto nuevo DEBE tener su traducción, incluido el mensaje de WhatsApp.
+- RF-29.2 El título, la descripción, Open Graph y Twitter DEBEN hablarle al negocio y nombrar Tarija
+  y Bolivia.
+- RF-29.3 `img/og-image.svg` y su PNG DEBEN mostrar la promesa de la portada, con la versión `?v=5`
+  en las dos páginas.
